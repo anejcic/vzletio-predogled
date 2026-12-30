@@ -1,0 +1,76 @@
+/* Pisave demo strani. Brskalnik prenese samo tiste, ki jih stran uporablja. */
+@font-face{font-family:"Bricolage";src:url(pisave/bricolage-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Bricolage";src:url(pisave/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Onest";src:url(pisave/onest-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Onest";src:url(pisave/onest.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"DM Sans";src:url(pisave/dmsans-ext.woff2) format("woff2");font-weight:100 1000;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"DM Sans";src:url(pisave/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Instrument Sans";src:url(pisave/instrument-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Instrument Sans";src:url(pisave/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Josefin Sans";src:url(pisave/josefin-ext.woff2) format("woff2");font-weight:100 700;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Josefin Sans";src:url(pisave/josefin.woff2) format("woff2");font-weight:100 700;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Syne";src:url(pisave/syne-ext.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Syne";src:url(pisave/syne.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"JetBrains Mono";src:url(pisave/jetbrains-ext.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"JetBrains Mono";src:url(pisave/jetbrains.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Unbounded";src:url(pisave/unbounded-ext.woff2) format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Unbounded";src:url(pisave/unbounded.woff2) format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Figtree";src:url(pisave/figtree-ext.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Figtree";src:url(pisave/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Titan";src:url(pisave/titan-ext.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Titan";src:url(pisave/titan.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Yeseva";src:url(pisave/yeseva-ext.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Yeseva";src:url(pisave/yeseva.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Bodoni Moda";src:url(pisave/bodoni-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Bodoni Moda";src:url(pisave/bodoni.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+
+/* Tehnicna osnova. Videz ima vsaka stran svoj. */
+*,*::before,*::after{box-sizing:border-box}
+:root{--ven:cubic-bezier(.23,1,.32,1);--sem:cubic-bezier(.77,0,.175,1);--pred:cubic-bezier(.32,.72,0,1)}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body,h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}ul,ol{list-style:none}fieldset{border:0;min-width:0}
+img,svg,canvas{display:block;max-width:100%}img{height:auto}
+button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit}a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+[hidden]{display:none!important}
+.skrito{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:root{--vz:38px}.v-okvirju{--vz:0px}
+.vz-demo{position:relative;z-index:9;display:flex;align-items:center;justify-content:center;gap:12px;height:38px;padding:0 14px;background:#121218;color:#F7F6F2;font:600 14px/1 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-decoration:none;text-transform:none;white-space:nowrap}
+.vz-demo b{color:#FFAA45;font-weight:700}.vz-demo span{text-decoration:underline;text-underline-offset:4px}.vz-demo:active span{opacity:.6}
+.v-okvirju .vz-demo{display:none}
+@media print{.vz-demo{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-property:opacity,color,background-color!important}}
+/* Pisavi strani Macesen */
+@font-face{font-family:"Brygada";src:url(pisave/brygada-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Brygada";src:url(pisave/brygada.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Hanken";src:url(pisave/hanken-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Hanken";src:url(pisave/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+body{overflow-wrap:break-word}
+/* Pisava strani Pramen */
+@font-face{font-family:"Ysabeau";src:url(pisave/ysabeau-ext.woff2) format("woff2");font-weight:100 1000;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Ysabeau";src:url(pisave/ysabeau.woff2) format("woff2");font-weight:100 1000;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+/* Pisave strani Premik, Burja, Gladina in Barber */
+@font-face{font-family:"Overpass";src:url(pisave/overpass-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Overpass";src:url(pisave/overpass.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Geologica";src:url(pisave/geologica-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Geologica";src:url(pisave/geologica.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Albert Sans";src:url(pisave/albert-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Albert Sans";src:url(pisave/albert.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Anybody";src:url(pisave/anybody-ext.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Anybody";src:url(pisave/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Marcellus";src:url(pisave/marcellus-ext.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Marcellus";src:url(pisave/marcellus.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Shoulders";src:url(pisave/shoulders-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Shoulders";src:url(pisave/shoulders.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
+
+/* izbira jezika v pasu */
+select.vz-jezik{position:absolute;width:auto;min-height:0;margin:0;z-index:10;top:3px;right:8px;height:32px;min-width:52px;padding:0 4px;border:0;border-radius:8px;background:#2A2A33;color:#F7F6F2;font:600 13px/1 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;color-scheme:dark}
+.vz-jezik:focus-visible{outline:2px solid #FFAA45;outline-offset:1px}
+.v-okvirju .vz-jezik{display:none}
+@media(max-width:560px){.vz-demo{justify-content:flex-start;gap:8px;padding:0 66px 0 10px;font-size:12.5px}}
+@media(max-width:345px){.vz-demo{font-size:11px}}
+@media(pointer:coarse){select.vz-jezik{top:0;right:2px;height:38px;min-width:62px;border:3px solid transparent;border-radius:11px;background-clip:padding-box;font-size:16px}}
+@media(max-width:560px) and (pointer:coarse){.vz-demo{padding-right:72px}}
+@media print{.vz-jezik{display:none}}
+/* dolge nemške besede na telefonu */
+@media(max-width:560px){html:lang(de) body{hyphens:auto;overflow-wrap:break-word}html:lang(de) .brit{grid-template-columns:minmax(0,1fr)}}

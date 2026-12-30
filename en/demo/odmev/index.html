@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="../../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Odmev | A speaker with a single knob</title>
+<meta name="description" content="Turn the knob and listen. Meet the Odmev speaker in three colours. Demo project.">
+<meta name="theme-color" content="#D9CFF3">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Odmev | A speaker with a single knob"><meta property="og:description" content="Turn the knob and listen. Meet the Odmev speaker in three colours. Demo project."><meta property="og:image" content="../../assets/og/odmev.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23C2161B'/><circle cx='16' cy='16' r='9' fill='%23DADADA'/></svg>">
+<link rel="stylesheet" href="../../../demo/osnova.css?v=a934960a">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju')</script>
+<style>
+:root{--o:#D9CFF3;--n:#B1121A;--t:#1C1330}
+[data-b=moder]{--o:#FFD9B8;--n:#1C3FAE;--t:#101B45}[data-b=zelen]{--o:#F7C6D3;--n:#4F6B2C;--t:#26331A}
+body{background:var(--o);color:var(--t);font:400 20px/1.5 Outfit,sans-serif;overflow-x:clip}
+h1,h2,.u{font-family:Unbounded,sans-serif;letter-spacing:-.045em;line-height:1;font-weight:500}
+h2{font-size:clamp(32px,4.5vw,70px);text-wrap:balance}
+:focus-visible{outline:3px solid var(--t);outline-offset:4px;border-radius:8px}
+.g{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:12px 30px;border-radius:29px;background:var(--n);color:#fff;font-weight:600;text-decoration:none;transition:transform .16s var(--ven)}.g:active,.bv button:active,.pr:active{transform:scale(.97)}
+::view-transition-old(root){animation:none;z-index:0}::view-transition-new(root){animation:krog .6s var(--sem);mix-blend-mode:normal;z-index:1}@keyframes krog{from{clip-path:circle(0 at var(--kx) var(--ky))}to{clip-path:circle(150vmax at var(--kx) var(--ky))}}
+
+.z{position:relative;height:calc(100svh - var(--vz));min-height:620px;overflow:hidden}
+.z canvas{position:absolute;inset:0;width:100%;height:100%}
+.z header{position:absolute;z-index:4;left:3vw;right:3vw;top:24px;display:flex;justify-content:space-between;align-items:center}.z header .u{font-size:24px;font-weight:700}
+.zv{position:absolute;z-index:2;left:56%;top:52%;width:min(80vh,47vw);transform:translate(-50%,-50%);left:69%}.zv img{width:100%;filter:drop-shadow(0 40px 40px color-mix(in srgb,var(--t) 28%,transparent));will-change:transform}
+.gu{position:absolute;left:73.9%;top:25%;width:15.4%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;cursor:grab;touch-action:none;padding:0}.gu:active{cursor:grabbing}.gu::before{content:"";position:absolute;inset:-34%;border-radius:50%;background:conic-gradient(from 225deg,var(--n) calc(var(--g)*270deg),color-mix(in srgb,var(--t) 26%,transparent) 0 270deg,transparent 0);-webkit-mask:radial-gradient(closest-side,transparent 88%,#000 89%);mask:radial-gradient(closest-side,transparent 88%,#000 89%)}
+.gu i{position:absolute;inset:0;border-radius:50%;transform:rotate(calc(var(--g)*270deg - 135deg))}.gu i::after{content:"";position:absolute;left:50%;top:5%;width:7%;height:30%;margin-left:-3.5%;border-radius:4px;background:var(--n)}
+.z .be{position:absolute;z-index:3;left:3vw;bottom:44px;width:min(50vw,820px);pointer-events:none}.z .be>*{pointer-events:auto}
+.z h1{font-size:clamp(44px,7.1vw,122px);font-variation-settings:"wght" var(--w,300);line-height:.98;margin-bottom:28px}.z h1 span{display:block}
+.z .be p{max-width:360px;margin-bottom:26px}
+.pr{display:inline-flex;align-items:center;gap:14px;min-height:58px;padding:10px 26px 10px 12px;border-radius:29px;background:#fff;font-weight:600;transition:transform .16s var(--ven)}.pr svg{width:38px;height:38px;border-radius:50%;background:var(--n);padding:11px;fill:#fff}.pr path{transition:opacity .16s,transform .2s var(--ven);transform-origin:50% 50%}.pr .st{opacity:0;transform:scale(.8)}.pr[aria-pressed=true] .st{opacity:1;transform:none}.pr[aria-pressed=true] .ig{opacity:0;transform:scale(.8)}
+.bv{display:flex;gap:12px}.bv button{width:44px;height:44px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(255,255,255,.6);transition:transform .16s var(--ven),box-shadow .2s}.bv button[aria-pressed=true]{box-shadow:0 0 0 3px var(--o),0 0 0 6px var(--t)}
+
+/* deli */
+.de{height:540vh;position:relative;background:#D3CCD8}.de>div{position:sticky;top:0;height:100svh;overflow:hidden}.de .sl{position:absolute;left:50%;top:50%;width:max(100vw,150svh);transform:translate(-50%,-50%);will-change:transform}.de .sl img{width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}.de>div::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(211,204,216,1) 18%,rgba(211,204,216,.981) 23.3%,rgba(211,204,216,.931) 28.7%,rgba(211,204,216,.86) 34%,rgba(211,204,216,.598) 40%,rgba(211,204,216,.203) 46%,rgba(211,204,216,0) 52%);opacity:0;transition:opacity .3s;pointer-events:none}.de.mim>div::after{opacity:1}
+.de ol{z-index:2;position:absolute;left:3vw;bottom:44px;width:min(500px,86vw);min-height:230px}.de li{position:absolute;left:0;bottom:0;opacity:0;transform:translateY(14px);transition:opacity .16s,transform .16s var(--ven)}.de li.on{opacity:1;transform:none;transition:opacity .3s .08s,transform .35s .08s var(--ven)}.de li h2{margin-bottom:14px;font-size:clamp(34px,4.4vw,68px)}.de{--t:#1C1330;color:#1C1330}
+.de h2.uv{position:absolute;left:3vw;top:34px;right:3vw;transition:opacity .25s}.de.mim h2.uv{opacity:0}
+
+.gm{display:grid;grid-template-columns:5fr 7fr;align-items:stretch}.gm img{width:100%;height:100%;object-fit:cover;max-height:900px}.gm>div{padding:clamp(60px,8vw,150px) 5vw;align-self:center}.gm p{max-width:460px;margin-top:24px}
+.gm dl{display:grid;grid-template-columns:1fr 1fr;gap:22px 30px;margin-top:44px;max-width:520px}.gm dt{font-size:17px}.gm dd{font:500 clamp(24px,2.3vw,34px)/1.1 Unbounded,sans-serif;letter-spacing:-.04em}
+.pl{position:relative}.pl img{width:100%;height:min(100svh,980px);object-fit:cover;object-position:30% 60%}
+
+.na{background:var(--n);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:clamp(70px,8vw,140px) 3vw;align-items:center;--o:var(--n)}.na .vi{position:relative;aspect-ratio:1}.na .vi img{position:absolute;inset:0;margin:auto;width:86%;opacity:0;transform:scale(.96);filter:blur(2px);transition:opacity .22s,transform .3s var(--ven),filter .22s}.na .vi img.on{opacity:1;transform:none;filter:none}
+.na h2{margin-bottom:30px}.na .bv{margin-bottom:34px}.na .bv button[aria-pressed=true]{box-shadow:0 0 0 3px var(--n),0 0 0 6px #fff}.na form{display:grid;gap:14px;max-width:440px}.na input{min-height:58px;border-radius:29px;border:0;padding:10px 26px;width:100%;color:#1C1330}.na .g{background:#fff;color:#1C1330;justify-content:center}.na [role=status]{min-height:3em}.na :focus-visible{outline-color:#fff}
+.na .ce{font:500 clamp(40px,5vw,76px)/1 Unbounded,sans-serif;letter-spacing:-.05em;margin-bottom:26px}
+footer{background:var(--n);color:#fff;padding:0 3vw 36px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:15px}
+@media(max-width:860px){
+ body{font-size:18px}.zv{left:50%;top:37%;width:min(84vw,46svh)}.z .be{width:auto;right:20px;left:20px;bottom:26px}.z h1{font-size:12.6vw;margin-bottom:14px}.z .be p{margin-bottom:16px;max-width:none}.z header{left:20px;right:20px;top:18px}
+ .gu{width:20%}.gu::before{inset:-26%}
+ .gm,.na{grid-template-columns:minmax(0,1fr)}.gm>div,.na{padding-inline:20px}.gm img{max-height:110vw}.de ol,.de h2.uv{left:20px}.de>div::after{background:linear-gradient(0deg,rgba(211,204,216,1) 24%,rgba(211,204,216,.98) 27.3%,rgba(211,204,216,.929) 30.7%,rgba(211,204,216,.86) 34%,rgba(211,204,216,.584) 39.3%,rgba(211,204,216,.197) 44.7%,rgba(211,204,216,0) 50%)}.pl img{height:110vw}.na .vi{order:-1;max-width:420px;width:100%;margin-inline:auto}
+}
+@media(prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}.de{height:auto}.de>div{position:relative;height:auto;padding:40px 0}.de .sl{position:static;transform:none;width:100%}.de ol{position:static;width:auto;padding:0 3vw;display:grid;gap:26px}.de li{position:static;opacity:1;transform:none}.de h2.uv{position:static;padding:0 3vw;margin-bottom:44px}}
+</style>
+</head>
+<body>
+<a class="vz-demo" href="../../#projekti"><b>Demo project</b><span>Back to Vzletio</span></a>
+<section class="z"><canvas aria-hidden="true"></canvas>
+  <header><span class="u">Odmev</span><div class="bv" role="group" aria-label="Speaker colour"><button type="button" style="--c:#C2161B" data-v="rdec" aria-label="Red" aria-pressed="true"></button><button type="button" style="--c:#2348B8" data-v="moder" aria-label="Blue" aria-pressed="false"></button><button type="button" style="--c:#9DB878" data-v="zelen" aria-label="Pistachio" aria-pressed="false"></button></div></header>
+  <div class="zv"><img src="../../../demo/odmev/slike/rdec.webp" alt="Round speaker with a metal grille and one knob" width="1100" height="1125" data-gl><button class="gu" type="button" role="slider" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30"><i></i></button></div>
+  <div class="be"><h1><span>From a whisper</span><span>to a dance.</span></h1><p>One knob, no app. Turn it and watch what happens to the headline.</p><button class="pr" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="ig" d="M3 1.500v13l11-6.500z"/><path class="st" d="M2.500 2h4v12h-4zM9.500 2h4v12h-4z"/></svg><span>Play</span></button></div>
+</section>
+
+<section class="de" aria-label="What’s inside"><div><div class="sl"><img src="../../../demo/odmev/slike/deli.webp" alt="The speaker taken apart: grille, casing, wooden ring, cone, coil, circuit board and back plate" width="1800" height="1200" loading="lazy"></div><h2 class="uv">Seven parts, all replaceable</h2>
+  <ol><li><h2>Grille</h2><p>One piece of aluminium with 3,600 holes. Take it off by hand and rinse it under the tap.</p></li><li><h2>Casing</h2><p>Five coats of lacquer, the same kind used on motorbikes. Scratches polish out.</p></li><li><h2>Wooden ring</h2><p>Walnut dampens vibration, so you don’t hear the table.</p></li><li><h2>Cone</h2><p>Paper and wool. Light enough for a whisper and stiff enough for bass.</p></li><li><h2>Coil</h2><p>Copper, wound to within seven hundredths of a millimetre.</p></li><li><h2>Circuit board</h2><p>Bluetooth and an input for a turntable. There’s no microphone, so it isn’t listening to you.</p></li><li><h2>Back</h2><p>Four screws and a battery you change yourself.</p></li></ol></div></section>
+
+<section class="gm"><img src="../../../demo/odmev/slike/gumb.webp" alt="A finger turning the ridged metal knob" width="1100" height="1375" loading="lazy"><div><h2>Turn, press, done.</h2><p>Turning changes the volume, pressing stops the music. It does nothing else, because we didn’t miss anything else.</p><dl><div><dd>22 hours</dd><dt>on one charge</dt></div><div><dd>1.9 kg</dd><dt>and Ø 24 cm</dt></div><div><dd>40 W</dd><dt>for rooms up to 45 m²</dt></div><div><dd>7 years</dd><dt>of guaranteed parts</dt></div></dl></div></section>
+<section class="pl"><img src="../../../demo/odmev/slike/polica.webp" alt="Red speaker on a shelf, someone dancing in the living room behind it" width="1600" height="1067" loading="lazy"></section>
+
+<section class="na" id="naroci"><div><h2>Which colour will play at your place?</h2><div class="bv" role="group" aria-label="Colour to order"><button type="button" style="--c:#C2161B" data-v="rdec" aria-label="Red" aria-pressed="true"></button><button type="button" style="--c:#2348B8" data-v="moder" aria-label="Blue" aria-pressed="false"></button><button type="button" style="--c:#9DB878" data-v="zelen" aria-label="Pistachio" aria-pressed="false"></button></div><p class="ce">€249</p><form><input type="email" aria-label="Email address" placeholder="you@address.com" autocomplete="email" required><button class="g">Tell me when it’s here</button><p role="status"></p></form></div>
+  <div class="vi" aria-hidden="true"><img class="on" src="../../../demo/odmev/slike/rdec.webp" alt="" width="1100" height="1125" loading="lazy" data-i="rdec"><img src="../../../demo/odmev/slike/moder.webp" alt="" width="1100" height="1125" loading="lazy" data-i="moder"><img src="../../../demo/odmev/slike/zelen.webp" alt="" width="1100" height="1125" loading="lazy" data-i="zelen"></div></section>
+<footer><span>Odmev, the speaker with one knob</span><span>A made-up product. Vzletio built this site as a demo project.</span></footer>
+<script>
+const $=(s,k=document)=>k.querySelector(s),$$=(s,k=document)=>[...k.querySelectorAll(s)],mir=matchMedia('(prefers-reduced-motion:reduce)').matches,R=document.documentElement;
+/* Barva: nova barva strani se razpre iz pritisnjenega gumba */
+const IM={rdec:'red',moder:'blue',zelen:'pistachio'};let bar='rdec';
+const barva=async(v,x,y)=>{if(v===bar)return;const s=new Image;s.src=`../../../demo/odmev/slike/${v}.webp`;try{await s.decode()}catch{}bar=v;const f=()=>{R.dataset.b=v;$('[data-gl]').src=s.src;$$('.bv button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$$('.vi img').forEach(i=>i.classList.toggle('on',i.dataset.i===v))};R.style.setProperty('--kx',x+'px');R.style.setProperty('--ky',y+'px');document.startViewTransition&&!mir?document.startViewTransition(f).ready.catch(()=>{}):f()};
+$$('.bv button').forEach(b=>b.onclick=()=>{const r=b.getBoundingClientRect();barva(b.dataset.v,r.left+r.width/2,r.top+r.height/2)});
+/* Gumb za glasnost */
+const gu=$('.gu'),h=$('.z h1'),im=$('[data-gl]');let g=.3,igra=false;
+const nas=v=>{g=Math.max(0,Math.min(1,v));gu.style.setProperty('--g',g);gu.setAttribute('aria-valuenow',Math.round(g*100));gu.setAttribute('aria-valuetext',Math.round(g*100)+' percent');h.style.setProperty('--w',Math.round(200+g*700));if(gl)gl.gain.setTargetAtTime(igra?g*g*.5:0,ac.currentTime,.04)};
+const kot=e=>{const r=gu.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI};let vl=null,zk=0;
+gu.addEventListener('pointerdown',e=>{if(vl!==null)return;vl=e.pointerId;zk=kot(e);gu.setPointerCapture(vl);if(!igra)predvajaj(true)});
+gu.addEventListener('pointermove',e=>{if(e.pointerId!==vl)return;const k=kot(e);let d=k-zk;if(d>180)d-=360;if(d<-180)d+=360;zk=k;nas(g+d/270)});['pointerup','pointercancel'].forEach(t=>gu.addEventListener(t,e=>{if(e.pointerId===vl)vl=null}));
+gu.addEventListener('keydown',e=>{const d={ArrowUp:.05,ArrowRight:.05,ArrowDown:-.05,ArrowLeft:-.05,Home:-1,End:1}[e.key];if(d){e.preventDefault();nas(g+d)}});
+/* Zvok nastane v brskalniku: bas, akord in tolkalo */
+let ac,gl,ut=0,cz;const T=.5;
+function ton(f,t,d,v,o){const a=ac.createOscillator(),b=ac.createGain();a.type=o;a.frequency.value=f;b.gain.setValueAtTime(0,t);b.gain.linearRampToValueAtTime(v,t+.02);b.gain.exponentialRampToValueAtTime(.001,t+d);a.connect(b).connect(gl);a.start(t);a.stop(t+d+.05)}
+function utrip(){while(cz<ac.currentTime+.2){const i=ut%16,ak=[[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7],[164.8,207.7,246.9]][i>>2];if(i%2===0){const o=ac.createOscillator(),b=ac.createGain();o.frequency.setValueAtTime(130,cz);o.frequency.exponentialRampToValueAtTime(42,cz+.12);b.gain.setValueAtTime(.9,cz);b.gain.exponentialRampToValueAtTime(.001,cz+.28);o.connect(b).connect(gl);o.start(cz);o.stop(cz+.3)}ton(ak[0]/4,cz,.42,.5,'triangle');if(i%4===0)ak.forEach(f=>ton(f,cz,1.7,.13,'triangle'));ton(ak[(ut*2)%3]*2,cz+T/2,.3,.08,'sine');const z=(cz-ac.currentTime)*1000;setTimeout(()=>igra&&obroc(ut),Math.max(0,z));cz+=T;ut++}}
+let tik;function predvajaj(d){igra=d;const p=$('.pr');p.setAttribute('aria-pressed',d);$('span',p).textContent=d?'Stop':'Play';if(d){if(!ac){ac=new(window.AudioContext||webkitAudioContext)();gl=ac.createGain();gl.gain.value=0;const lp=ac.createBiquadFilter();lp.frequency.value=2600;gl.connect(lp).connect(ac.destination)}ac.resume();cz=ac.currentTime+.05;clearInterval(tik);utrip();tik=setInterval(utrip,60)}else clearInterval(tik);nas(g)}
+$('.pr').onclick=()=>predvajaj(!igra);document.addEventListener('visibilitychange',()=>document.hidden&&igra&&predvajaj(false));
+/* Obroci: rastejo iz zvočnika, večja glasnost pomeni širši val */
+const c=$('.z canvas'),x=c.getContext('2d');let O=[],W,H,D,vid=true,b0=0;const vel=()=>{D=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D};vel();addEventListener('resize',vel);
+const obroc=()=>{O.push({t:performance.now(),g});b0=performance.now()};new IntersectionObserver(([e])=>vid=e.isIntersecting).observe(c);
+(function ris(t){if(vid){const r=im.getBoundingClientRect(),q=c.getBoundingClientRect(),X=r.left-q.left+r.width/2,Y=r.top-q.top+r.height*.48,P=r.width/2,s=getComputedStyle(R).getPropertyValue('--n');x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);x.strokeStyle=s;
+  O=O.filter(o=>t-o.t<2600);for(const o of O){const p=(t-o.t)/2600,e=1-Math.pow(1-p,2.2);x.globalAlpha=(1-p)*(.25+o.g*.6);x.lineWidth=1.5+o.g*22*(1-p);x.beginPath();x.arc(X,Y,Math.max(1,P*.94+e*P*(.4+o.g*1.9)),0,7);x.stroke()}x.globalAlpha=1;
+  if(!igra&&!mir)for(let i=1;i<4;i++){x.globalAlpha=.16/i;x.lineWidth=2;x.beginPath();x.arc(X,Y,P*(1+i*(.09+g*.16))+Math.sin(t/900-i)*4,0,7);x.stroke()}x.globalAlpha=1;
+  const u=Math.max(0,1-(t-b0)/220);im.style.transform=mir?'':`scale(${1+u*g*.022})`}requestAnimationFrame(ris)})(0);
+nas(g);
+/* Deli: kamera potuje od dela do dela */
+const de=$('.de'),sl=$('.de .sl'),li=$$('.de li'),XD=[.123,.278,.438,.578,.685,.762,.872],ZD=[2.3,2.2,2.3,2.4,3.5,3.4,2.3];if(!mir){let zad=-2,ch=false;const mk=(a,b,p)=>a+(b-a)*p,gl2=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+ const f=()=>{ch=false;const r=de.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight)))*8-.6,k=Math.max(-1,Math.min(6,Math.floor(p))),d=gl2(Math.max(0,Math.min(1,(p-k-.45)/.55))),st=i=>i<0||i>6?[.5,1]:[XD[i],innerWidth<860?ZD[i]*.86:ZD[i]],A=st(k),B=st(k+1),X=mk(A[0],B[0],d),Z=mk(A[1],B[1],d),w=sl.offsetWidth;const zam=innerWidth<860?0:Math.min(1,Z-1)*innerWidth*.17;
+  sl.style.transform=`translate(-50%,-50%) translate(${(.5-X)*w*Z+zam}px,${innerWidth<860?-innerHeight*.17*Math.min(1,Z-1):0}px) scale(${Z})`;const n=d>.5?k+1:k;if(n!==zad){zad=n;li.forEach((e,i)=>e.classList.toggle('on',i===n));de.classList.toggle('mim',n>=0)}};
+ addEventListener('scroll',()=>{if(!ch){ch=true;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()}
+$('form').onsubmit=e=>{e.preventDefault();$('.na [role=status]').textContent=`We’d put you on the list for the ${IM[bar]} Odmev. The speaker is made up, so we haven’t saved or sent your address.`};
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Premik, Transport per Straße, See und Luft</title><meta name="description" content="Folgen Sie einem Container vom Hof bis zum Schiff, berechnen Sie den Transport und verfolgen Sie eine Sendung. Demoprojekt."><meta name="theme-color" content="#F2F3F1">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Premik, Transport per Straße, See und Luft"><meta property="og:description" content="Ein Container, der ganze Weg. Demoseite des Studios Vzletio."><meta property="og:image" content="../../assets/og/premik.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141416'/%3E%3Crect x='3' y='10' width='26' height='12' fill='%23E63E22'/%3E%3Cpath d='M9 10v12M15 10v12M21 10v12' stroke='%23141416' stroke-width='1.500'/%3E%3C/svg%3E">
+<link rel="preload" href="../../../demo/pisave/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../demo/osnova.css?v=a934960a"><link rel="stylesheet" href="../../../demo/premik/premik.css?v=9492e8c4">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju');document.documentElement.classList.add('js')</script></head><body>
+<a class="vz-demo" href="../../#projekti"><b>Demoprojekt</b><span>Zurück zu Vzletio</span></a>
+<header class="gl"><a class="logo" href="#vrh">Premik</a><nav aria-label="Hauptmenü"><a href="#storitve">Leistungen</a><a href="#sledi">Tracking</a><a href="#skladisce">Lager</a></nav><a class="g" href="#izracun">Preis berechnen</a></header>
+<main id="vrh">
+<section class="pot" aria-label="Der Weg eines Containers"><div class="oder">
+  <p class="velika" aria-hidden="true">unsere leistungen</p>
+  <img class="rez" data-src="../../../demo/premik/slike/mirno.webp" alt="Gelber Reachstacker vor einem Containerstapel" width="1920" height="1080" hidden>
+  <canvas id="p3" aria-hidden="true"></canvas>
+  <div class="t t1" data-a="-1" data-b=".045"><h1>Folgen Sie dem roten Container</h1><div class="po"><p>Vom Hof bis zum Schiff. Wir transportieren auf der Straße, zur See und in der Luft, und Sie sprechen immer mit derselben Person.</p><p class="gu"><a class="g" href="#izracun">Transport berechnen</a><a class="g s" href="#sledi">Sendung verfolgen</a></p></div></div>
+  <div class="t t2" id="t-st" data-a=".262" data-b=".385"><h2 class="skrito">Unsere Leistungen</h2><ul class="trak">
+    <li><h3>Straßentransport</h3><p>Ein ganzer Lkw oder nur eine Palette. In Europa fahren wir jeden Werktag.</p></li>
+    <li><h3>Seefracht</h3><p>Container ab Koper und Triest auf alle Kontinente. Den Platz auf dem Schiff buchen wir.</p></li>
+    <li><h3>Luftfracht</h3><p>Für Fracht, die übermorgen da sein muss. Wir holen sie noch am selben Tag ab.</p></li>
+    <li><h3>Zoll</h3><p>Die Papiere sind fertig, bevor der Lkw losfährt. An der Grenze steht er deshalb nicht.</p></li></ul></div>
+  <div class="t kor l pr" data-a=".466" data-b=".502"><h2>Abholung zu Ihrer Wunschzeit</h2><p>Der Fahrer ruft Sie dreißig Minuten vorher an.</p></div>
+  <div class="t kor d" data-a=".517" data-b=".55"><h2>Sie sehen, wo Ihre Fracht ist</h2><p>Die Position wird alle zehn Minuten aktualisiert. Ohne Anmeldung.</p></div>
+  <div class="t kor l" data-a=".565" data-b=".602"><h2>Verspätungen melden wir zuerst</h2><p>Mit neuer Ankunftszeit und Grund, nicht mit einer Ausrede.</p></div>
+  <div class="t mor" data-a=".77" data-b=".85"><h2>Jetzt hat er neun Tage Zeit</h2><ul><li><b>Versichert</b>bis zum vollen Warenwert</li><li><b>Versiegelt</b>von Ihrem Hof bis zum Empfänger</li><li><b>Gemessen</b>Temperatur und Stöße auf dem ganzen Weg</li></ul></div>
+  <div class="t zr" data-a=".93" data-b="2"><h2>Wenn es eilt, gehen wir höher</h2><p>Eine Luftsendung ist in Europa am nächsten Tag da.</p></div>
+  <nav class="post" aria-label="Stationen der Reise"><button type="button" data-p="0">Hof</button><button type="button" data-p=".27">Lkw</button><button type="button" data-p=".485">Straße</button><button type="button" data-p=".7">Hafen</button><button type="button" data-p=".8">Meer</button><button type="button" data-p=".965">Luft</button></nav>
+</div></section>
+<span id="storitve" class="sidro"></span>
+
+<section class="sle" id="sledi"><div class="sl-g"><h2>Wo ist meine Fracht?</h2><form novalidate><label for="st">Sendungsnummer</label><div><input id="st" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PRM 482 116" aria-describedby="st-n"><button class="g">Suchen</button></div><p id="st-n" role="alert"></p></form><p class="prim">Probieren Sie: <button type="button">PRM 482 116</button><button type="button">PRM 730 205</button><button type="button">PRM 915 048</button></p></div><div class="sl-r" aria-live="polite"></div></section>
+
+<section class="izr" id="izracun"><h2>Was kostet der Transport?</h2><form class="iz-v" novalidate>
+  <div class="kra"><label>Von<select name="od"></select></label><button type="button" class="men" aria-label="Richtung tauschen"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg></button><label>Nach<select name="do"></select></label></div>
+  <div class="pal"><div class="pa-n"><label for="pl">Paletten</label><output for="pl"></output></div><svg class="prik" viewBox="0 0 1360 300" role="img" aria-label="Auslastung des Anhängers"></svg><input type="range" id="pl" min="1" max="33" value="12"><p class="op">Klicken Sie auf den Anhänger oder ziehen Sie den Regler. Jede Palette bis 700 kg.</p></div>
+  <fieldset class="dod"><legend>Extras</legend><label><input type="checkbox" name="hl"><span>Kühlung</span></label><label><input type="checkbox" name="dv"><span>Hebebühne</span></label><label><input type="checkbox" name="za"><span>Versicherung</span></label></fieldset></form>
+  <fieldset class="nac"><legend class="skrito">Transportart</legend></fieldset><div class="iz-d"><p class="op">Richtpreis ohne MwSt. Den Endpreis bestätigen wir binnen einer Stunde.</p><button type="button" class="g" id="naprej">Anfrage senden</button></div></section>
+
+<section class="skl" id="skladisce"><img src="../../../demo/premik/slike/skladisce-1920.webp" srcset="../../../demo/premik/slike/skladisce-1000.webp 1000w,../../../demo/premik/slike/skladisce-1920.webp 1920w,../../../demo/premik/slike/skladisce-2880.webp 2880w" sizes="100vw" alt="Hochregallager mit gelbem Stapler" width="2880" height="1620" loading="lazy"><div class="sk-b"><h2>Sie darf auch warten</h2><p>In Koper und Ljubljana haben wir 18.000 Palettenplätze. Sie zahlen nur die Tage, an denen die Ware wirklich bei uns steht.</p></div></section>
+
+<section class="pov" id="povprasevanje"><div><h2>Sagen Sie uns, was wir fahren</h2><p class="uv">Es antwortet die Person, die Ihren Transport auch betreut. Werktags binnen einer Stunde.</p><dl class="nar"></dl></div>
+  <form novalidate><label>Name und Firma<input name="ime" autocomplete="name" required></label><div class="dva"><label>E-Mail<input name="mail" type="email" inputmode="email" autocomplete="email" required></label><label>Abholtag<input name="dan" type="date" required></label></div><label>Was ist in der Fracht?<textarea name="opis" rows="3" placeholder="Zum Beispiel Möbel in Kartons, 4 Tonnen"></textarea></label><p class="nap" role="alert"></p><button class="g">Anfrage senden</button><p class="op">Demo: Die Daten bleiben in Ihrem Browser.</p></form><div class="ok" tabindex="-1" hidden></div></section>
+</main>
+<footer class="no"><p>Firma, Preise und Sendungen sind erfunden. Das Studio Vzletio hat die Seite gebaut, um zu zeigen, was die Website einer Spedition kann.</p><a class="g s" href="../../#kontakt">So eine Website möchte ich</a><p class="vel" aria-hidden="true">Premik</p></footer>
+<script src="premik.js?v=b2648e8f" type="module"></script>
+</body></html>

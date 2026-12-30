@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Budilka | Sveže pražena kava po pošti</title>
+<meta name="description" content="Kava, ki pride, preden je zmanjka. Povejte, koliko je spijete, in mi izračunamo ostalo. Demonstracijski projekt.">
+<meta name="theme-color" content="#FFC61A">
+<meta property="og:type" content="website"><meta property="og:locale" content="sl_SI"><meta property="og:title" content="Budilka | Sveže pražena kava po pošti"><meta property="og:description" content="Kava, ki pride, preden je zmanjka. Povejte, koliko je spijete, in mi izračunamo ostalo. Demonstracijski projekt."><meta property="og:image" content="../../assets/og/budilka.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='17' r='12' fill='%23F0327F'/><path d='M16 10v7l5 3' stroke='%23FFC61A' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="../osnova.css?v=a934960a">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju')</script>
+<style>
+:root{--y:#FFC61A;--p:#DD1063;--b:#1B1B9E;--w:#FFF9EA;--skok:cubic-bezier(.34,1.45,.64,1)}
+body{background:var(--y);color:var(--b);font:600 19px/1.45 "DM Sans",sans-serif;overflow-x:clip}
+h1,h2,h3,.f{font-family:Titan,sans-serif;font-weight:400;line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(40px,6.2vw,100px);text-wrap:balance}
+:focus-visible{outline:4px solid var(--b);outline-offset:4px;border-radius:10px}
+.g{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:12px 34px 14px;border-radius:40px;background:var(--b);color:#fff;font:400 24px/1 Titan,sans-serif;text-decoration:none;box-shadow:0 7px 0 #0d0d5e;transition:transform .12s var(--ven),box-shadow .12s var(--ven),background-color .2s}
+.g:active{transform:translateY(6px);box-shadow:0 1px 0 #0d0d5e}
+@media(hover:hover) and (pointer:fine){.g:hover{background:#2a2ad0}}
+
+/* zacetek */
+.z{position:relative;min-height:calc(100svh - var(--vz));overflow:hidden;padding:24px 4vw 120px;display:flex;flex-direction:column}
+.z header{display:flex;justify-content:space-between;align-items:center;z-index:3;position:relative}.z header .f{font-size:32px;color:var(--p)}
+.z h1{line-height:.98;font-size:clamp(56px,11.6vw,210px);color:var(--p);margin-top:3vh;position:relative;z-index:1}.z h1 span{display:block;width:max-content}
+.vre{position:absolute;z-index:2;right:15vw;bottom:-6vh;height:min(82vh,820px);width:auto;filter:drop-shadow(26px 26px 0 rgba(27,27,158,.18));transform:rotate(9deg);transform-origin:50% 90%}
+.z .sp{margin-top:auto;position:relative;z-index:3;max-width:430px}.z .sp p{font-size:21px;margin-bottom:24px}
+.ura{position:absolute;z-index:3;right:4vw;top:24vh;width:clamp(120px,13vw,200px);border-radius:50%;transition:transform .16s var(--ven)}.ura:active{transform:scale(.95)}.ura svg{width:100%;overflow:visible}.ura.zv svg{animation:zvoni .5s linear}@keyframes zvoni{0%,100%{transform:none}15%,45%,75%{transform:rotate(-9deg)}30%,60%,90%{transform:rotate(9deg)}}
+.ob{position:absolute;right:calc(100% + 14px);top:18%;background:var(--w);padding:12px 18px;border-radius:22px 22px 4px 22px;font-size:17px;line-height:1.25;width:max-content;max-width:210px;text-align:left}
+.val{position:absolute;left:0;right:0;bottom:-1px;z-index:2;width:100%;height:9vw;color:var(--p);pointer-events:none}
+
+/* portret */
+.po{background:var(--p);color:var(--w);padding:60px 4vw 0;display:grid;grid-template-columns:7fr 5fr;gap:4vw;align-items:end}
+.po h2{color:var(--y)}.po ul{margin:44px 0 90px;display:grid;gap:18px;max-width:600px}.po ul{grid-template-columns:max-content 1fr}.po li{display:grid;grid-column:1/-1;grid-template-columns:subgrid;column-gap:18px;font-size:22px;align-items:baseline}.po li b{font:400 34px/1 Titan,sans-serif;color:var(--y);min-width:3.3em}
+.po img{width:100%;border-radius:200px 200px 0 0;aspect-ratio:4/5;object-fit:cover}
+
+/* sestavljalnik */
+.se{background:var(--w);padding:clamp(80px,9vw,150px) 4vw}.se>h2{color:var(--p);margin-bottom:60px}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.vp{display:grid;gap:44px}.vp h3{font-size:34px;margin-bottom:18px}
+.iz{display:flex;flex-wrap:wrap;gap:12px}.iz button{min-height:58px;padding:10px 24px;border-radius:32px;border:3px solid var(--b);font-weight:800;transition:transform .16s var(--ven),background-color .15s,color .15s}.iz button:active{transform:scale(.95)}.iz button[aria-pressed=true]{background:var(--b);color:#fff}
+.sk{display:flex;gap:6px}.sk button{flex:1;max-width:84px;transition:transform .2s var(--skok);opacity:.28}.sk button.on{opacity:1}.sk button:active{transform:scale(.9)}.sk svg{width:100%}
+.re{position:sticky;top:24px;align-self:start;background:var(--y);border-radius:44px;padding:clamp(26px,3.2vw,50px);min-height:560px;display:flex;flex-direction:column;overflow:hidden}
+.re .f{font-size:clamp(34px,3.8vw,58px)}.re p{margin-top:12px;max-width:400px}
+.vs{flex:1;position:relative;min-height:250px;margin:20px 0}.vs img{position:absolute;bottom:0;left:50%;height:250px;width:auto;transform:translateX(calc(-50% + var(--x))) rotate(var(--r));transition:transform .4s var(--skok),opacity .2s}
+.vs img.ne{opacity:0;transform:translateX(-50%) translateY(60px) scale(.94)}
+.ce{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}.ce b{font:400 clamp(44px,4.6vw,70px)/.9 Titan,sans-serif;color:var(--p);font-variant-numeric:tabular-nums}.ce small{display:block;font-size:16px;font-weight:700}
+
+/* trak in okus */
+.mi{display:grid;grid-template-columns:1fr 1fr}.mi>div{background:#1546E8;color:#fff;padding:clamp(50px,6vw,110px) 4vw;display:flex;flex-direction:column;justify-content:center}.mi h2{color:var(--y);margin-bottom:28px;font-size:clamp(36px,4.6vw,76px)}.mi p{max-width:480px;font-size:21px}.mi img{width:100%;height:100%;object-fit:cover;min-height:420px}
+
+/* vprasanja in narocilo */
+.vpr{background:#E9AF0C url(slike/miza.webp) 100% 50%/cover no-repeat;padding:clamp(90px,10vw,170px) 4vw}.vpr dl{max-width:500px;margin-top:44px;display:grid;gap:26px}.vpr dt{font:400 28px/1.05 Titan,sans-serif;color:var(--p);margin-bottom:6px}.vpr h2{max-width:7em}
+.na{background:var(--p);color:#fff;padding:clamp(80px,9vw,140px) 4vw 150px;text-align:center;position:relative}.na h2{color:var(--y)}.na form{display:flex;gap:12px;max-width:640px;margin:44px auto 0;flex-wrap:wrap}.na input{flex:1 1 280px;min-height:64px;border:0;border-radius:40px;padding:10px 28px;background:#fff;color:var(--b);font-weight:700}.na p{margin-top:22px;font-size:18px;min-height:3em}
+.na :focus-visible,.po :focus-visible{outline-color:var(--y)}
+footer{background:var(--p);color:#fff;padding:0 4vw 90px;font-size:15px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.kos{position:fixed;z-index:30;left:50%;bottom:16px;translate:-50% 0;display:flex;align-items:center;gap:20px;background:var(--b);color:#fff;border-radius:40px;padding:9px 9px 9px 28px;white-space:nowrap;transform:translateY(160%);transition:transform .4s var(--pred);font-weight:700}.kos.on{transform:none}.kos .g{min-height:48px;padding:8px 24px 10px;font-size:19px;background:var(--y);color:var(--b);box-shadow:none}.kos .g:active{transform:scale(.97)}
+@media(max-width:860px){
+ body{font-size:18px}.z{padding:18px 20px 90px}.z h1{font-size:17.6vw;margin-top:18px}.vre{height:54svh;right:-15vw;bottom:4svh}.ura{width:88px;top:auto;right:auto;left:22px;bottom:49svh}.ob{right:auto;left:calc(100% + 8px);top:-20px;font-size:14px;max-width:130px;border-radius:18px 18px 18px 4px;padding:9px 12px}.z .sp{max-width:46vw}.z .sp p{font-size:17px;margin-bottom:16px}.g{font-size:20px;min-height:56px;padding-inline:24px;white-space:nowrap}
+ .po,.sg,.mi{grid-template-columns:minmax(0,1fr)}.po{padding-inline:20px}.po li{font-size:18px}.po li b{font-size:26px}.po ul{margin-bottom:20px}.se,.vpr,.na,.mi>div{padding-inline:20px}.re{position:static}.se>h2{margin-bottom:40px}
+ .vpr{background:var(--y)}.vpr::after{content:"";display:block;aspect-ratio:3/2;margin:40px -20px -90px;background:url(slike/miza.webp) 70% 50%/cover}
+ .kos{left:12px;right:12px;translate:none;justify-content:space-between;padding-left:20px}footer{padding-bottom:140px}
+}
+/* Tarce za prst */header a{display:inline-block;padding-block:9px;margin-block:-9px}
+</style>
+</head>
+<body>
+<a class="vz-demo" href="../../#projekti"><b>Demonstracijski projekt</b><span>Nazaj na Vzletio</span></a>
+<main>
+<section class="z">
+  <header><span class="f">Budilka</span><a href="#sestavi">Sestavi naročilo</a></header>
+  <h1><span>Zbudi se,</span><span>kava je tu.</span></h1>
+  <img class="vre" src="slike/vreca.webp" alt="Roza vrečka kave Budilka" width="733" height="1300">
+  <button class="ura" type="button"><span class="skrito">Pozvoni. </span><span class="ob" role="status">Živijo!</span><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#1B1B9E" stroke-width="12" stroke-linecap="round"><path d="m52 172-16 18M148 172l16 18"/><path d="M26 58a28 28 0 0 1 40-34M174 58a28 28 0 0 0-40-34" fill="#1B1B9E"/></g><circle cx="100" cy="106" r="78" fill="#FFF9EA" stroke="#1B1B9E" stroke-width="12"/><g stroke="#1B1B9E" stroke-width="7" stroke-linecap="round"><path d="M100 42v8M100 162v8M36 106h8M156 106h8"/></g><path id="kaz-u" d="M100 106V68" stroke="#DD1063" stroke-width="11" stroke-linecap="round"/><path id="kaz-m" d="M100 106V52" stroke="#1B1B9E" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="106" r="8" fill="#1B1B9E"/></svg></button>
+  <div class="sp"><p>Sveže pražena kava pride v nabiralnik tik preden je zmanjka. Vrečka stane 9,90 €, poštnina nič.</p><a class="g" href="#sestavi">Sestavi naročilo</a></div>
+  <svg class="val" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 62c100-50 200-50 300 0s200 50 300 0 200-50 300 0 200 50 300 0v50H0z"/></svg>
+</section>
+
+<section class="po"><div><h2>Zjutraj nihče ne bere etiket.</h2><ul><li><b>torek</b>Spražimo kavo. Samo toliko, kot ste je naročili.</li><li><b>sreda</b>Vrečka gre na pošto, še topla.</li><li><b>četrtek</b>Pade v nabiralnik. Vi še spite.</li></ul></div><img src="slike/portret.webp" alt="Razmršena ženska v črtasti pižami drži skodelico kave in se veselo čudi" width="1100" height="1375" loading="lazy"></section>
+
+<section class="se" id="sestavi"><h2>Koliko je spiješ?</h2>
+  <div class="sg"><div class="vp">
+    <div><h3 id="q1">Skodelic na dan</h3><div class="sk" role="group" aria-labelledby="q1"></div></div>
+    <div><h3 id="q2">Kako jo kuhaš?</h3><div class="iz" role="group" aria-labelledby="q2" data-i="nacin"><button type="button" aria-pressed="true">V džezvi</button><button type="button" aria-pressed="false">V kafetieri</button><button type="button" aria-pressed="false">Skozi filter</button><button type="button" aria-pressed="false">Espresso</button></div></div>
+    <div><h3 id="q3">Kako te zbudi?</h3><div class="iz" role="group" aria-labelledby="q3" data-i="moc"><button type="button" aria-pressed="false">Potreplja po rami</button><button type="button" aria-pressed="true">Odgrne zavese</button><button type="button" aria-pressed="false">Vključi sireno</button></div></div>
+  </div>
+  <div class="re"><div aria-live="polite"><p class="f" id="r1"></p><p id="r2"></p></div><div class="vs" aria-hidden="true"></div><div class="ce"><p><b id="cena"></b><small id="r3"></small></p><a class="g" href="#naroci">Naroči</a></div></div></div>
+</section>
+
+<section class="mi"><div><h2>Lešnik, temna čokolada, nič grenkega.</h2><p>Dve zrni iz Brazilije in Gvatemale, pražena srednje temno. Dovolj krepka za mleko, dovolj mehka brez njega.</p></div><img src="slike/curek.webp" alt="Kava teče iz kafetiere v rožnato skodelico" width="1400" height="933" loading="lazy"></section>
+
+<section class="vpr"><h2>Še zaspana vprašanja</h2><dl><div><dt>Lahko preskočim mesec?</dt><dd>Lahko. V vsakem sporočilu je gumb »Še spim«, ki naslednjo vrečko prestavi.</dd></div><div><dt>Kaj, če mi ni všeč?</dt><dd>Prvo vrečko obdržiš, denar pa vrnemo.</dd></div><div><dt>Imate brez kofeina?</dt><dd>Imamo. V opombo napiši »naj še spim«.</dd></div></dl></section>
+
+<section class="na" id="naroci"><h2>Jutri bo lažje vstati.</h2><form><input type="email" aria-label="E-poštni naslov" placeholder="tvoj@naslov.si" autocomplete="email" required><button class="g">Pošlji prvo vrečko</button></form><p role="status"></p></section>
+</main>
+<footer><span>Budilka, pražarna kave</span><span>Izmišljeno podjetje. Stran je izdelal Vzletio kot demonstracijski projekt.</span></footer>
+<div class="kos" aria-hidden="true" inert><span id="k1"></span><a class="g" href="#naroci">Naroči</a></div>
+<script>
+const $=(s,k=document)=>k.querySelector(s),$$=(s,k=document)=>[...k.querySelectorAll(s)],mir=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* Ura kaže pravi čas in zazvoni */
+const ura=$('.ura'),ob=$('.ob');const cas=()=>{const d=new Date(),h=d.getHours(),m=d.getMinutes();$('#kaz-u').setAttribute('transform',`rotate(${(h%12+m/60)*30} 100 106)`);$('#kaz-m').setAttribute('transform',`rotate(${m*6} 100 106)`);return[h,m]};
+const [h,m]=cas();setInterval(cas,20000);ob.textContent=`Ura je ${h}.${String(m).padStart(2,'0')}. ${h<10?'Čas za prvo.':h<14?'Čas za drugo.':h<18?'Še zadnja danes.':'Danes raje čaj.'}`;
+const ZV=['Drrrin! Še pet minut?','Zdaj pa res vstani.','Nehaj, sosedje spijo.'];let zv=0;ura.onclick=()=>{ura.classList.remove('zv');ura.offsetWidth;ura.classList.add('zv');ob.textContent=ZV[zv++%3]};
+/* Vrečka se rahlo nagne za miško, z zaostankom */
+const vr=$('.vre');if(!mir&&matchMedia('(hover:hover) and (pointer:fine)').matches){let c=9,r=9,v=0,tece=false;const f=()=>{v=(v+(c-r)*.05)*.86;r+=v;vr.style.transform=`rotate(${r}deg)`;if(Math.abs(v)>.002||Math.abs(c-r)>.01)requestAnimationFrame(f);else tece=false};$('.z').addEventListener('pointermove',e=>{c=9+(e.clientX/innerWidth-.5)*-14;if(!tece){tece=true;requestAnimationFrame(f)}})}
+/* Izračun: grami na skodelico x skodelice, vrečka ima 250 g */
+const S={s:3,nacin:0,moc:1},GR=[8,7,13,9],ML=['zelo fino mleto','srednje fino mleto','grobo mleto','fino mleto'],MO=['blaga','srednja','krepka'];
+$('.sk').innerHTML=Array.from({length:6},(_,i)=>`<button type="button" aria-label="${i+1} na dan"><svg viewBox="0 0 70 62"><path d="M4 8h46v26a20 20 0 0 1-20 20h-6A20 20 0 0 1 4 34z" fill="#DD1063"/><path d="M50 15h5a10 10 0 0 1 0 20h-6" fill="none" stroke="#DD1063" stroke-width="7"/><ellipse cx="27" cy="9" rx="23" ry="6" fill="#4a1a12"/></svg></button>`).join('');
+$('.vs').innerHTML=Array.from({length:5},()=>'<img src="slike/vreca.webp" alt="" width="733" height="1300" loading="lazy" class="ne">').join('');
+const mn=(n,a,b,c,d)=>n===1?a:n===2?b:n<5?c:d;
+function rac(){const dni=Math.floor(250/(S.s*GR[S.nacin])),na=Math.max(1,Math.round(30/dni)),cena=(na*9.9).toFixed(2).replace('.',',');
+ $$('.sk button').forEach((b,i)=>{b.classList.toggle('on',i<S.s);b.setAttribute('aria-pressed',i===S.s-1)});
+ $('#r1').textContent=`Ena vrečka ti traja ${dni} ${mn(dni,'dan','dneva','dni','dni')}.`;$('#r2').textContent=`Zato pošljemo ${na} ${mn(na,'vrečko','vrečki','vrečke','vrečk')} na mesec. Kava bo ${ML[S.nacin]} in ${MO[S.moc]}.`;
+ $('#cena').textContent=cena+' €';$('#r3').textContent='na mesec, s poštnino';$('#k1').textContent=`${na} × Budilka, ${cena} €`;
+ const v=Math.min(5,na);$$('.vs img').forEach((g,i)=>{g.classList.toggle('ne',i>=v);const o=i-(v-1)/2;g.style.setProperty('--x',o*(v>3?58:80)+'px');g.style.setProperty('--r',o*6+'deg')})}
+$$('.sk button').forEach((b,i)=>b.onclick=()=>{S.s=i+1;rac()});$$('.iz').forEach(z=>$$('button',z).forEach((b,i)=>b.onclick=()=>{$$('button',z).forEach(x=>x.setAttribute('aria-pressed',x===b));S[z.dataset.i]=i;rac()}));rac();
+/* Spodnja vrstica z naročilom */
+const kos=$('.kos');let vid=false,kon=false;const pk=()=>{const d=vid&&!kon;kos.classList.toggle('on',d);kos.inert=!d;kos.setAttribute('aria-hidden',!d)};new IntersectionObserver(([e])=>{vid=e.boundingClientRect.bottom<0;pk()}).observe($('.re'));new IntersectionObserver(([e])=>{kon=e.isIntersecting||e.boundingClientRect.top<0;pk()}).observe($('.na'));
+$('form').onsubmit=e=>{e.preventDefault();$('.na [role=status]').textContent=`Naročeno: ${$('#k1').textContent}. No, skoraj. Stran je demonstracijska, zato vrečke ne bo in nič ni bilo poslano.`};
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sl"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Burja, smučarska očala za belo temo</title><meta name="description" content="Smučarska očala, ki v megli ločijo sneg od ledu. Poglejte skozi steklo in sestavite svoj par. Demonstracijski projekt."><meta name="theme-color" content="#E8EEF2">
+<meta property="og:type" content="website"><meta property="og:locale" content="sl_SI"><meta property="og:title" content="Burja, očala za belo temo"><meta property="og:description" content="Poletite skozi steklo. Demonstracijska stran studia Vzletio."><meta property="og:image" content="../../assets/og/burja.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232310D8'/%3E%3Cpath d='M5 13q0-5 6-5h10q6 0 6 5v4q0 6-5 6-3 0-4-3-1-2-2-2t-2 2q-1 3-4 3-5 0-5-6z' fill='%23FF5A2A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../osnova.css?v=a934960a"><link rel="stylesheet" href="burja.css?v=8d60368d"><link rel="modulepreload" href="3d.js?v=b932f706">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju');document.documentElement.classList.add('js')</script></head><body>
+<a class="vz-demo" href="../../#projekti"><b>Demonstracijski projekt</b><span>Nazaj na Vzletio</span></a>
+<header class="gl"><a class="logo" href="#vrh">Burja</a><nav aria-label="Glavni meni"><a href="#vreme">Stekla</a><a href="#zgradba">Zgradba</a><a href="#velikost">Velikost</a><a href="#sestavi">Sestavite</a></nav><button type="button" class="kos" aria-haspopup="dialog">Košarica <b>0</b></button></header>
+<canvas id="oc" aria-hidden="true"></canvas>
+<main id="vrh">
+<section class="let" aria-label="Pogled skozi očala"><div class="oder"><canvas class="svet" aria-hidden="true"></canvas><img class="rez" src="slike/led-1280.webp" alt="" hidden>
+  <div class="megla" aria-hidden="true"></div>
+</div><div class="nad">
+  <div class="t1"><h1><span class="skrito">Burja. </span>Očala, ki v beli temi ločijo sneg od ledu</h1><p><a class="g" href="#sestavi">Sestavite svoja</a><a class="g s" href="#vreme">Preizkusite steklo</a></p></div>
+  <div class="t2"><h2>Zdaj vidite, kam greste</h2><p class="nam"></p></div>
+</div></section>
+
+<section class="vreme" id="vreme"><div class="vr-o"><img class="vr-i" alt="Smučišče v slabi vidljivosti" src="slike/megla-1920.webp" loading="lazy" width="1920" height="1080"><div class="okno"><img alt="" src="slike/jantar-1920.webp" loading="lazy" width="1920" height="1080"></div><svg class="okvir" aria-hidden="true"><path class="o1"/><path class="o2"/></svg><button type="button" class="prijem" aria-label="Premaknite steklo. Uporabite puščične tipke."></button>
+  <div class="vr-t"><h2>Povlecite steklo čez progo</h2><p id="vr-p" aria-live="polite"></p></div><fieldset class="vr-g"><legend class="skrito">Vreme</legend></fieldset></div></section>
+
+<section class="zgr" id="zgradba"><div class="zg-o"><div class="mesto" data-m="zgr"></div><div class="zg-t"><h2>Pet delov, nobenega odveč</h2><ol></ol></div></div></section>
+
+<section class="por"><img src="slike/portret-1500.webp" srcset="slike/portret-800.webp 800w,slike/portret-1500.webp 1500w,slike/portret-2400.webp 2400w" sizes="(max-width:800px) 100vw, 50vw" alt="Smučarka z modro čelado in zrcalnimi očali v sneženju" width="2400" height="3001" loading="lazy"><div><h2>Zamegljen je lahko hrib. Steklo ne.</h2><p>Med dvema stekloma je sedem milimetrov suhega zraka. Tople sape notri ne pusti, mraz ostane zunaj, zato se leča ne zarosi niti na sedežnici.</p><dl><div><dt>Menjava stekla v rokavicah</dt><dd>4 s</dd></div><div><dt>Vidni kot</dt><dd>190°</dd></div><div><dt>Teža s trakom</dt><dd>148 g</dd></div></dl></div></section>
+
+<section class="ses" id="sestavi"><div class="mesto vrti" data-m="ses" tabindex="0" role="img" aria-label="Očala v prostoru. Zavrtite jih z miško, prstom ali puščicama."></div><form class="se-n"><h2>Sestavite svoja</h2><fieldset class="k-l"><legend>Steklo <output></output></legend></fieldset><fieldset class="k-o"><legend>Okvir <output></output></legend></fieldset><fieldset class="k-t"><legend>Trak <output></output></legend></fieldset><fieldset class="k-d"><legend>Zraven</legend></fieldset><div class="se-c"><p>Velikost <a href="#velikost" id="vel-i"></a></p><b id="cena" aria-live="polite"></b><button type="button" class="g" id="vkos">Daj v košarico</button></div></form></section>
+
+<section class="vel" id="velikost"><div class="ve-r"><svg viewBox="0 0 600 560" role="img" aria-labelledby="ve-o"></svg></div><div class="ve-t"><h2>Vam bodo prav?</h2><label class="dr"><span>Širina obraza <output></output></span><input type="range" min="118" max="162" value="138" step="1"></label><p class="op">Izmerite od senca do senca, čez ličnice.</p><label class="st"><input type="checkbox" id="kor"><span>Spodaj nosim korekcijska očala</span></label><div class="ve-o" id="ve-o" aria-live="polite"></div><button type="button" class="g s" id="uporabi">Uporabi to velikost</button></div></section>
+
+<section class="vpr" id="vprasanja"><h2>Preden greste na sneg</h2><div>
+<details name="v"><summary>Eno steklo za ves dan ali dve?</summary><p>Če smučate le ob lepem vremenu, vzemite Jasno. Če greste ven tudi, ko drugi ostanejo v koči, vzemite Meglo in jo opoldne zamenjajte.</p></details>
+<details name="v"><summary>Kako očistim notranje steklo?</summary><p>Mokrega ne drgnite. Očala odprite, počakajte, da se posušijo, in obrišite z mehko krpo iz etuija.</p></details>
+<details name="v"><summary>Ali se prilegajo moji čeladi?</summary><p>Da, trak ima silikon in stranska zgloba, ki se prilagodita. Med čelado in okvirjem naj bo prostora za mezinec, ne za dlan.</p></details>
+<details name="v"><summary>Kaj, če se steklo opraska?</summary><p>Steklo zamenjate sami. Rezervno stane 39 €, okvir ostane isti.</p></details></div></section>
+</main>
+<footer class="no"><p class="ve" aria-hidden="true">BURJA</p><p>Znamka, izdelek in cene so izmišljeni. Stran je naredil studio Vzletio, da pokaže, kaj zmore predstavitev enega samega izdelka.</p><a class="g s" href="../../#kontakt">Želim takšno stran</a></footer>
+<dialog class="kosara" aria-labelledby="ko-n"><header><h2 id="ko-n">Košarica</h2><button type="button" class="x" aria-label="Zapri">×</button></header><ul></ul><p class="pra">Prazna je. Sestavite svoj par in ga dajte sem.</p><footer><p>Skupaj <b></b></p><button type="button" class="g" id="nar">Oddaj naročilo</button><p class="op">Demo: naročila ne pošljemo nikamor.</p></footer></dialog>
+<script src="burja.js?v=24a6e783" type="module"></script>
+</body></html>

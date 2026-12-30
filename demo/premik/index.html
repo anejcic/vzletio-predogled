@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Premik, prevoz po cesti, morju in zraku</title><meta name="description" content="Sledite zabojniku od dvorišča do ladje, izračunajte prevoz in preverite pošiljko. Demonstracijski projekt."><meta name="theme-color" content="#F2F3F1">
+<meta property="og:type" content="website"><meta property="og:locale" content="sl_SI"><meta property="og:title" content="Premik, prevoz po cesti, morju in zraku"><meta property="og:description" content="En zabojnik, cela pot. Demonstracijska stran studia Vzletio."><meta property="og:image" content="../../assets/og/premik.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141416'/%3E%3Crect x='3' y='10' width='26' height='12' fill='%23E63E22'/%3E%3Cpath d='M9 10v12M15 10v12M21 10v12' stroke='%23141416' stroke-width='1.500'/%3E%3C/svg%3E">
+<link rel="preload" href="../pisave/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../osnova.css?v=a934960a"><link rel="stylesheet" href="premik.css?v=9492e8c4">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju');document.documentElement.classList.add('js')</script></head><body>
+<a class="vz-demo" href="../../#projekti"><b>Demonstracijski projekt</b><span>Nazaj na Vzletio</span></a>
+<header class="gl"><a class="logo" href="#vrh">Premik</a><nav aria-label="Glavni meni"><a href="#storitve">Storitve</a><a href="#sledi">Sledenje</a><a href="#skladisce">Skladišče</a></nav><a class="g" href="#izracun">Izračun prevoza</a></header>
+<main id="vrh">
+<section class="pot" aria-label="Pot enega zabojnika"><div class="oder">
+  <p class="velika" aria-hidden="true">naše storitve</p>
+  <img class="rez" data-src="slike/mirno.webp" alt="Rumeno dvigalo pred skladovnico zabojnikov" width="1920" height="1080" hidden>
+  <canvas id="p3" aria-hidden="true"></canvas>
+  <div class="t t1" data-a="-1" data-b=".045"><h1>Sledite rdečemu zabojniku</h1><div class="po"><p>Od dvorišča do ladje. Tovor vozimo po cesti, morju in zraku, vi pa ves čas govorite z isto osebo.</p><p class="gu"><a class="g" href="#izracun">Izračunajte prevoz</a><a class="g s" href="#sledi">Sledite pošiljki</a></p></div></div>
+  <div class="t t2" id="t-st" data-a=".262" data-b=".385"><h2 class="skrito">Naše storitve</h2><ul class="trak">
+    <li><h3>Cestni prevoz</h3><p>Cela kamionska enota ali samo ena paleta. Po Evropi vozimo vsak delovni dan.</p></li>
+    <li><h3>Ladijski prevoz</h3><p>Zabojniki iz Kopra in Trsta na vse celine. Rezervacijo na ladji uredimo mi.</p></li>
+    <li><h3>Letalski prevoz</h3><p>Za tovor, ki mora biti tam pojutrišnjem. Prevzamemo ga še isti dan.</p></li>
+    <li><h3>Carina</h3><p>Papirje pripravimo, preden tovornjak odpelje. Na meji zato ne stoji.</p></li></ul></div>
+  <div class="t kor l pr" data-a=".466" data-b=".502"><h2>Prevzamemo ob uri, ki jo izberete</h2><p>Voznik vas pokliče trideset minut prej.</p></div>
+  <div class="t kor d" data-a=".517" data-b=".55"><h2>Vidite, kje je tovor</h2><p>Lega se osveži vsakih deset minut. Prijava ni potrebna.</p></div>
+  <div class="t kor l" data-a=".565" data-b=".602"><h2>Zamudo vam povemo prvi</h2><p>Z novo uro prihoda in razlogom, ne z opravičilom.</p></div>
+  <div class="t mor" data-a=".77" data-b=".85"><h2>Zdaj ima devet dni časa</h2><ul><li><b>Zavarovan</b>do polne vrednosti blaga</li><li><b>Zapečaten</b>od vašega dvorišča do prejemnika</li><li><b>Izmerjen</b>temperatura in tresljaji ves čas poti</li></ul></div>
+  <div class="t zr" data-a=".93" data-b="2"><h2>Kadar se mudi, gremo više</h2><p>Zračna pošiljka je v Evropi naslednji dan.</p></div>
+  <nav class="post" aria-label="Postaje na poti"><button type="button" data-p="0">Dvorišče</button><button type="button" data-p=".27">Tovornjak</button><button type="button" data-p=".485">Cesta</button><button type="button" data-p=".7">Pristanišče</button><button type="button" data-p=".8">Morje</button><button type="button" data-p=".965">Zrak</button></nav>
+</div></section>
+<span id="storitve" class="sidro"></span>
+
+<section class="sle" id="sledi"><div class="sl-g"><h2>Kje je moj tovor?</h2><form novalidate><label for="st">Številka pošiljke</label><div><input id="st" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PRM 482 116" aria-describedby="st-n"><button class="g">Poišči</button></div><p id="st-n" role="alert"></p></form><p class="prim">Poskusite: <button type="button">PRM 482 116</button><button type="button">PRM 730 205</button><button type="button">PRM 915 048</button></p></div><div class="sl-r" aria-live="polite"></div></section>
+
+<section class="izr" id="izracun"><h2>Koliko stane prevoz?</h2><form class="iz-v" novalidate>
+  <div class="kra"><label>Od<select name="od"></select></label><button type="button" class="men" aria-label="Zamenjaj smer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg></button><label>Do<select name="do"></select></label></div>
+  <div class="pal"><div class="pa-n"><label for="pl">Palete</label><output for="pl"></output></div><svg class="prik" viewBox="0 0 1360 300" role="img" aria-label="Zasedenost prikolice"></svg><input type="range" id="pl" min="1" max="33" value="12"><p class="op">Kliknite na prikolico ali povlecite drsnik. Vsaka paleta do 700 kg.</p></div>
+  <fieldset class="dod"><legend>Dodatno</legend><label><input type="checkbox" name="hl"><span>Hlajenje</span></label><label><input type="checkbox" name="dv"><span>Dvižna ploščad</span></label><label><input type="checkbox" name="za"><span>Zavarovanje</span></label></fieldset></form>
+  <fieldset class="nac"><legend class="skrito">Način prevoza</legend></fieldset><div class="iz-d"><p class="op">Okvirna cena brez DDV. Končno potrdimo v eni uri.</p><button type="button" class="g" id="naprej">Pošljite povpraševanje</button></div></section>
+
+<section class="skl" id="skladisce"><img src="slike/skladisce-1920.webp" srcset="slike/skladisce-1000.webp 1000w,slike/skladisce-1920.webp 1920w,slike/skladisce-2880.webp 2880w" sizes="100vw" alt="Visokoregalno skladišče z rumenim viličarjem" width="2880" height="1620" loading="lazy"><div class="sk-b"><h2>Lahko tudi počaka</h2><p>V Kopru in Ljubljani imamo 18.000 paletnih mest. Plačate samo dneve, ko je tovor res pri nas.</p></div></section>
+
+<section class="pov" id="povprasevanje"><div><h2>Povejte, kaj peljemo</h2><p class="uv">Odgovori oseba, ki bo prevoz tudi vodila. V delovnem času v eni uri.</p><dl class="nar"></dl></div>
+  <form novalidate><label>Ime in podjetje<input name="ime" autocomplete="name" required></label><div class="dva"><label>E-pošta<input name="mail" type="email" inputmode="email" autocomplete="email" required></label><label>Dan prevzema<input name="dan" type="date" required></label></div><label>Kaj je v tovoru?<textarea name="opis" rows="3" placeholder="Na primer pohištvo v škatlah, 4 tone"></textarea></label><p class="nap" role="alert"></p><button class="g">Pošljite povpraševanje</button><p class="op">Demo: podatki ostanejo v vašem brskalniku.</p></form><div class="ok" tabindex="-1" hidden></div></section>
+</main>
+<footer class="no"><p>Podjetje, cene in pošiljke so izmišljene. Stran je naredil studio Vzletio, da pokaže, kaj zmore spletna stran prevoznika.</p><a class="g s" href="../../#kontakt">Želim takšno stran</a><p class="vel" aria-hidden="true">Premik</p></footer>
+<script src="premik.js?v=335d9dfb" type="module"></script>
+</body></html>

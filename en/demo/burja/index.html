@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Burja, ski goggles for flat light</title><meta name="description" content="Ski goggles that tell snow from ice in the fog. Look through the lens and build your own pair. Demo project."><meta name="theme-color" content="#E8EEF2">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Burja, goggles for flat light"><meta property="og:description" content="Fly through the lens. A demo site by studio Vzletio."><meta property="og:image" content="../../assets/og/burja.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232310D8'/%3E%3Cpath d='M5 13q0-5 6-5h10q6 0 6 5v4q0 6-5 6-3 0-4-3-1-2-2-2t-2 2q-1 3-4 3-5 0-5-6z' fill='%23FF5A2A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../demo/osnova.css?v=a934960a"><link rel="stylesheet" href="../../../demo/burja/burja.css?v=8d60368d"><link rel="modulepreload" href="../../../demo/burja/3d.js?v=b932f706">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju');document.documentElement.classList.add('js')</script></head><body>
+<a class="vz-demo" href="../../#projekti"><b>Demo project</b><span>Back to Vzletio</span></a>
+<header class="gl"><a class="logo" href="#vrh">Burja</a><nav aria-label="Main menu"><a href="#vreme">Lenses</a><a href="#zgradba">Build</a><a href="#velikost">Size</a><a href="#sestavi">Make yours</a></nav><button type="button" class="kos" aria-haspopup="dialog">Basket <b>0</b></button></header>
+<canvas id="oc" aria-hidden="true"></canvas>
+<main id="vrh">
+<section class="let" aria-label="View through the goggles"><div class="oder"><canvas class="svet" aria-hidden="true"></canvas><img class="rez" src="../../../demo/burja/slike/led-1280.webp" alt="" hidden>
+  <div class="megla" aria-hidden="true"></div>
+</div><div class="nad">
+  <div class="t1"><h1><span class="skrito">Burja. </span>Goggles that tell snow from ice in flat light</h1><p><a class="g" href="#sestavi">Make your own</a><a class="g s" href="#vreme">Try the lens</a></p></div>
+  <div class="t2"><h2>Now you can see where you’re going</h2><p class="nam"></p></div>
+</div></section>
+
+<section class="vreme" id="vreme"><div class="vr-o"><img class="vr-i" alt="Ski slope in poor visibility" src="../../../demo/burja/slike/megla-1920.webp" loading="lazy" width="1920" height="1080"><div class="okno"><img alt="" src="../../../demo/burja/slike/jantar-1920.webp" loading="lazy" width="1920" height="1080"></div><svg class="okvir" aria-hidden="true"><path class="o1"/><path class="o2"/></svg><button type="button" class="prijem" aria-label="Move the lens. Use the arrow keys."></button>
+  <div class="vr-t"><h2>Drag the lens across the slope</h2><p id="vr-p" aria-live="polite"></p></div><fieldset class="vr-g"><legend class="skrito">Weather</legend></fieldset></div></section>
+
+<section class="zgr" id="zgradba"><div class="zg-o"><div class="mesto" data-m="zgr"></div><div class="zg-t"><h2>Five parts, none to spare</h2><ol></ol></div></div></section>
+
+<section class="por"><img src="../../../demo/burja/slike/portret-1500.webp" srcset="../../../demo/burja/slike/portret-800.webp 800w,../../../demo/burja/slike/portret-1500.webp 1500w,../../../demo/burja/slike/portret-2400.webp 2400w" sizes="(max-width:800px) 100vw, 50vw" alt="Skier in a blue helmet and mirrored goggles in falling snow" width="2400" height="3001" loading="lazy"><div><h2>The mountain can be foggy. The lens can’t.</h2><p>Between two lenses there are seven millimetres of dry air. Warm breath can’t get in and the cold stays out, so the lens won’t fog even on the chairlift.</p><dl><div><dt>Lens change with gloves on</dt><dd>4 s</dd></div><div><dt>Field of view</dt><dd>190°</dd></div><div><dt>Weight with strap</dt><dd>148 g</dd></div></dl></div></section>
+
+<section class="ses" id="sestavi"><div class="mesto vrti" data-m="ses" tabindex="0" role="img" aria-label="Goggles in 3D. Turn them with the mouse, a finger or the arrow keys."></div><form class="se-n"><h2>Make your own</h2><fieldset class="k-l"><legend>Lens <output></output></legend></fieldset><fieldset class="k-o"><legend>Frame <output></output></legend></fieldset><fieldset class="k-t"><legend>Strap <output></output></legend></fieldset><fieldset class="k-d"><legend>Extras</legend></fieldset><div class="se-c"><p>Size <a href="#velikost" id="vel-i"></a></p><b id="cena" aria-live="polite"></b><button type="button" class="g" id="vkos">Add to basket</button></div></form></section>
+
+<section class="vel" id="velikost"><div class="ve-r"><svg viewBox="0 0 600 560" role="img" aria-labelledby="ve-o"></svg></div><div class="ve-t"><h2>Will they fit you?</h2><label class="dr"><span>Face width <output></output></span><input type="range" min="118" max="162" value="138" step="1"></label><p class="op">Measure from temple to temple, across the cheekbones.</p><label class="st"><input type="checkbox" id="kor"><span>I wear prescription glasses underneath</span></label><div class="ve-o" id="ve-o" aria-live="polite"></div><button type="button" class="g s" id="uporabi">Use this size</button></div></section>
+
+<section class="vpr" id="vprasanja"><h2>Before you hit the snow</h2><div>
+<details name="v"><summary>One lens for the whole day or two?</summary><p>If you only ski in good weather, take Clear. If you go out when others stay in the hut, take Fog and swap it at noon.</p></details>
+<details name="v"><summary>How do I clean the inner lens?</summary><p>Don’t rub it wet. Open the goggles, let them dry and wipe with the soft cloth from the case.</p></details>
+<details name="v"><summary>Will they fit my helmet?</summary><p>Yes, the strap has silicone grip and two side hinges that adapt. There should be room for a little finger between helmet and frame, not a whole hand.</p></details>
+<details name="v"><summary>What if the lens gets scratched?</summary><p>You change the lens yourself. A spare costs €39 and the frame stays the same.</p></details></div></section>
+</main>
+<footer class="no"><p class="ve" aria-hidden="true">BURJA</p><p>The brand, product and prices are made up. Studio Vzletio built this site to show what a single-product showcase can do.</p><a class="g s" href="../../#kontakt">I want a site like this</a></footer>
+<dialog class="kosara" aria-labelledby="ko-n"><header><h2 id="ko-n">Basket</h2><button type="button" class="x" aria-label="Close">×</button></header><ul></ul><p class="pra">It’s empty. Build your pair and drop it in here.</p><footer><p>Total <b></b></p><button type="button" class="g" id="nar">Place order</button><p class="op">Demo: the order isn’t sent anywhere.</p></footer></dialog>
+<script src="burja.js?v=ec98ecb7" type="module"></script>
+</body></html>

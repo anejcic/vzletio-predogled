@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sl" data-barva="cesnja">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Pramen | Frizerski salon, kjer barvo poskusite vnaprej</title>
+<meta name="description" content="Poskusite novo barvo na svoji sliki, sestavite obisk z znano ceno in se naročite k svojemu frizerju. Demonstracijski projekt.">
+<meta name="theme-color" content="#E9B4B9">
+<meta property="og:type" content="website"><meta property="og:locale" content="sl_SI"><meta property="og:title" content="Pramen | Frizerski salon, kjer barvo poskusite vnaprej"><meta property="og:description" content="Poskusite novo barvo na svoji sliki, sestavite obisk z znano ceno in se naročite k svojemu frizerju. Demonstracijski projekt."><meta property="og:image" content="../../assets/og/pramen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23E9B4B9'/><path d='M9 5c0 9 12 9 12 22M14 5c0 8 9 9 9 17M9 14c1 5 6 6 6 13' fill='none' stroke='%238E1128' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="preload" as="image" href="slike/hm-cesnja.webp" media="(max-width:760px),(max-aspect-ratio:1/1)"><link rel="preload" as="image" imagesrcset="slike/h-cesnja-1600.webp 1600w, slike/h-cesnja-2560.webp 2560w, slike/h-cesnja-3840.webp 3840w" imagesizes="max(100vw,178vh)" media="(min-width:761px) and (min-aspect-ratio:1001/1000)">
+<link rel="stylesheet" href="../osnova.css?v=a934960a">
+<link rel="stylesheet" href="pramen.css?v=e1bf7bb0">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju')</script>
+</head>
+<body>
+<a class="vz-demo" href="../../#projekti"><b>Demonstracijski projekt</b><span>Nazaj na Vzletio</span></a>
+<header class="gl"><a class="zn" href="#vrh">Pramen</a><nav aria-label="Glavna"><a href="#preizkus">Poskusi barvo</a><a href="#obisk">Cenik</a><a href="#ekipa">Ekipa</a><a href="#nega">Nega</a><a href="#bon">Darilni bon</a><a class="mo" href="#termin">Naroči se</a></nav></header>
+<main>
+
+<section class="hero" id="vrh">
+  <div class="sl"><picture data-b="cesnja" class="je"><source media="(max-width:760px),(max-aspect-ratio:1/1)" srcset="slike/hm-cesnja.webp"><img srcset="slike/h-cesnja-1600.webp 1600w, slike/h-cesnja-2560.webp 2560w, slike/h-cesnja-3840.webp 3840w" sizes="max(100vw,178vh)" src="slike/h-cesnja-2560.webp" alt="Portret z dolgimi lasmi v češnjevi barvi" width="3840" height="2160" fetchpriority="high"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="ht"><h1><span>Nova barva,</span> <span>preden sedete</span> <span>na stol.</span></h1><p>Izberite pramen. Z njim prebarvate lase na sliki in celo stran.</p></div>
+  <div class="hk"><div class="karta" role="radiogroup" aria-label="Barva las"></div><div class="hi"><p class="ime" aria-live="polite"></p><div class="gu"><a class="g" href="#termin" data-storitev="barva">Naroči to barvo</a><a class="g2" href="#preizkus">Poskusi na svoji sliki</a></div></div></div>
+  <button type="button" class="pavza" hidden>Ustavi gibanje</button>
+</section>
+
+<section class="pz w" id="preizkus">
+  <div class="pz-o"><img class="pz-p" src="slike/jaz-predogled.webp" alt="" width="1040" height="1300" loading="lazy"><canvas width="1200" height="1500" role="img" aria-label="Predogled barve las"></canvas><p class="pz-n" role="status" hidden></p><button type="button" class="drzi">Držite za prej</button></div>
+  <div class="pz-b">
+    <h2>Kako bi pristajala vam?</h2>
+    <p>Naložite svojo sliko. Stran sama poišče lase in jih prebarva, obraz in ozadje pusti pri miru.</p>
+    <div class="karta mala" role="radiogroup" aria-label="Barva na sliki"></div>
+    <label class="dr"><span>Moč barve <output>85 %</output></span><input type="range" min="20" max="100" value="85" id="moc"></label>
+    <div class="gu"><label class="g">Naloži svojo sliko<input type="file" accept="image/*" class="skrito" id="slika"></label><label class="g2 samotel">Fotografiraj se<input type="file" accept="image/*" capture="user" class="skrito" id="kamera"></label><button type="button" class="g2" id="shrani">Shrani sliko</button></div>
+    <p class="op">Slika ostane na vaši napravi in se nikamor ne pošlje. Prepoznavanje las se prvič nalaga nekaj sekund (približno 15 MB). Predogled je približek, končni odtenek določimo v salonu.</p>
+  </div>
+</section>
+
+<section class="ob" id="obisk"><div class="w ob-g">
+  <div class="ob-l"><canvas aria-hidden="true"></canvas><p>Počešite jih.</p></div>
+  <div class="ob-d">
+    <h2>Sestavite obisk. Cena je znana vnaprej.</h2>
+    <div class="zav" role="group" aria-label="Za koga"><button type="button" data-k="z" aria-pressed="true">Ženske</button><button type="button" data-k="m" aria-pressed="false">Moški</button><button type="button" data-k="o" aria-pressed="false">Otroci</button></div>
+    <label class="dr" id="dolz-o"><span>Dolžina vaših las <output></output></span><input type="range" min="8" max="70" value="46" id="dolz"></label>
+    <ul class="st"></ul>
+    <div class="vs"><p><b id="vsota">0 €</b><span id="cas"></span></p><a class="g" href="#termin">Izberi termin</a></div>
+  </div>
+</div></section>
+
+<section class="ek w" id="ekipa">
+  <h2>Trije stoli, trije ljudje. Vsak dela tisto, kar zna najbolje.</h2>
+  <div class="ek-g"></div>
+</section>
+
+<section class="pp" aria-labelledby="pp-n"><div class="w pp-g">
+  <div class="pp-t"><h2 id="pp-n">Štiri ure v soboto.</h2><p>Stari prameni so bili tri različne barve, konice suhe. Porezali smo tri centimetre, izenačili narastek in potegnili balayage od čokolade do medu.</p><p class="pp-c">Balayage za srednje dolge lase in striženje: <b>163 €</b></p><button type="button" class="g" id="pp-daj">Dodaj v moj obisk</button></div>
+  <div class="pp-s" style="--p:52%"><img src="slike/po-1000.webp" srcset="slike/po-1000.webp 1000w, slike/po-2000.webp 2000w" sizes="(max-width:900px) 100vw, 60vw" alt="Po obisku: sijoči valovi z naravnim prehodom do medenih konic" width="3312" height="2480" loading="lazy"><img class="a" src="slike/prej-1000.webp" srcset="slike/prej-1000.webp 1000w, slike/prej-2000.webp 2000w" sizes="(max-width:900px) 100vw, 60vw" alt="Pred obiskom: pusti lasje z neenakomernimi starimi prameni" width="3312" height="2480" loading="lazy"><i aria-hidden="true"></i><span class="l">Prej</span><span class="d">Potem</span><input type="range" min="0" max="100" value="52" step=".5" aria-label="Premaknite mejo med prej in potem"></div>
+</div></section>
+
+<section class="gv" id="glave"><div class="w gv-g"><h2>Pokažite s prstom</h2><p>Izberite frizuro, ki vam je blizu. Sliko pripnemo k vašemu terminu.</p><div class="gv-p"><button type="button" aria-label="Prejšnje frizure">‹</button><button type="button" aria-label="Naslednje frizure">›</button></div></div><div class="trak" tabindex="0" role="group" aria-label="Frizure"></div></section>
+
+<section class="te" id="termin"><div class="w">
+  <h2>Naročite se</h2>
+  <div class="te-p" id="te-p">
+    <div class="te-1"><h3>Vaš obisk</h3><ul class="te-s"></ul><p class="te-v"></p><a href="#obisk" class="po">Spremeni storitve</a><h3 id="kdo-n">Pri kom</h3><div class="kdo" role="group" aria-labelledby="kdo-n"></div></div>
+    <div class="te-2"><h3 id="dan-n">Dan</h3><div class="dnevi" role="group" aria-labelledby="dan-n"></div><h3 id="ura-n">Ura</h3><div class="ure" role="group" aria-labelledby="ura-n"></div>
+      <form novalidate><div class="po2"><label>Ime in priimek<input name="ime" autocomplete="name" required></label><label>Telefon<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label></div><label>Sporočilo frizerju<textarea name="spor" rows="2" placeholder="Na primer: občutljivo lasišče"></textarea></label><label class="kl"><input type="checkbox" name="opom" checked><span>Dan prej me spomnite s SMS-om</span></label><p class="nap" role="alert"></p><button class="g" type="submit">Potrdi termin</button><p class="op">Demo: podatki ostanejo v vašem brskalniku, salon ne obstaja.</p></form></div>
+  </div>
+  <div class="te-k" id="te-k" hidden tabindex="-1"></div>
+</div></section>
+
+<section class="ne" id="nega">
+  <div class="ne-s"><img src="slike/izdelki-1920.webp" srcset="slike/izdelki-1000.webp 1000w, slike/izdelki-1920.webp 1920w, slike/izdelki-2880.webp 2880w" sizes="(max-width:900px) 100vw, 62vw" alt="Šampon, maska, olje in krtača" width="2880" height="1620" loading="lazy"></div>
+  <div class="ne-b"><h2>Kaj potrebujejo vaši lasje doma?</h2><div class="kviz"></div><div class="kos"><h3>Odloženo za vas</h3><ul></ul><p class="kos-v"></p><button type="button" class="g" id="odlozi">Odložite mi v salonu</button><p class="op" role="status" id="kos-s"></p></div></div>
+</section>
+
+<section class="bo w" id="bon">
+  <div class="bo-o"><div class="bon"><svg viewBox="0 0 640 400" preserveAspectRatio="none" aria-hidden="true"></svg><b>Pramen</b><span class="bz"></span><p><span class="bi"></span><span class="bs"></span></p></div></div>
+  <div class="bo-b"><h2>Podarite dober dan za lase</h2><fieldset class="zn-z"><legend>Znesek</legend></fieldset><div class="po2"><label>Za koga<input id="b-ime" maxlength="24" placeholder="Ime"></label><label>Kratko voščilo<input id="b-spor" maxlength="60" placeholder="Vse najboljše!"></label></div><button type="button" class="g" id="b-pre">Prenesi bon</button><p class="op">Bon se prenese kot slika. V demu ga ni mogoče unovčiti.</p></div>
+</section>
+
+<section class="kj" id="kje"><img src="slike/salon-1920.webp" srcset="slike/salon-1000.webp 1000w, slike/salon-1920.webp 1920w, slike/salon-2880.webp 2880w" sizes="100vw" alt="Notranjost salona s tremi stoli in okroglimi ogledali" width="2880" height="1620" loading="lazy">
+  <div class="kj-b"><h2 id="stanje"></h2><table><tbody></tbody></table><p>Trg pod lipo 4, izmišljeno mesto. Vhod je brez stopnic, kolo pustite pred izložbo.</p></div></section>
+</main>
+<footer class="no"><p class="zn">Pramen</p><p>Salon, ljudje in cene so izmišljeni. Stran je naredil studio Vzletio, da pokaže, kaj zmore spletna stran frizerja.</p><a class="g3" href="../../#kontakt">Želim takšno stran</a></footer>
+
+<div class="dno"><a class="g" href="#termin">Naroči se</a><button type="button" class="g2 vp">Vprašaj</button></div>
+<button type="button" class="vp vpr" aria-expanded="false" aria-controls="klepet">Vprašaj</button>
+<div class="klepet" id="klepet" role="dialog" aria-label="Pogovor s salonom" hidden><header><b>Vprašajte Pramen</b><button type="button" class="x" aria-label="Zapri">×</button></header><div class="kp" aria-live="polite"></div><div class="kh"></div><form><input aria-label="Vaše vprašanje" placeholder="Napišite vprašanje" autocomplete="off" enterkeyhint="send"><button class="g">Pošlji</button></form><p class="op">Demo: odgovori so vnaprej pripravljeni.</p></div>
+<dialog class="po-d" aria-labelledby="po-n"><button type="button" class="x" aria-label="Zapri">×</button><img alt="" width="1760" height="2352"><div><h2 id="po-n"></h2><p></p><button type="button" class="g">Želim takšno</button></div></dialog>
+<script src="pramen.js?v=ad66dc81" defer></script>
+</body>
+</html>

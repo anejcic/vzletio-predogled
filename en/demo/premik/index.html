@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Premik, freight by road, sea and air</title><meta name="description" content="Follow a container from the yard to the ship, price your shipment and track a parcel. Demo project."><meta name="theme-color" content="#F2F3F1">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Premik, freight by road, sea and air"><meta property="og:description" content="One container, the whole journey. A demo site by studio Vzletio."><meta property="og:image" content="../../assets/og/premik.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141416'/%3E%3Crect x='3' y='10' width='26' height='12' fill='%23E63E22'/%3E%3Cpath d='M9 10v12M15 10v12M21 10v12' stroke='%23141416' stroke-width='1.500'/%3E%3C/svg%3E">
+<link rel="preload" href="../../../demo/pisave/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../demo/osnova.css?v=a934960a"><link rel="stylesheet" href="../../../demo/premik/premik.css?v=9492e8c4">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju');document.documentElement.classList.add('js')</script></head><body>
+<a class="vz-demo" href="../../#projekti"><b>Demo project</b><span>Back to Vzletio</span></a>
+<header class="gl"><a class="logo" href="#vrh">Premik</a><nav aria-label="Main menu"><a href="#storitve">Services</a><a href="#sledi">Tracking</a><a href="#skladisce">Warehouse</a></nav><a class="g" href="#izracun">Get a price</a></header>
+<main id="vrh">
+<section class="pot" aria-label="One container’s journey"><div class="oder">
+  <p class="velika" aria-hidden="true">our services</p>
+  <img class="rez" data-src="../../../demo/premik/slike/mirno.webp" alt="Yellow reach stacker in front of a stack of containers" width="1920" height="1080" hidden>
+  <canvas id="p3" aria-hidden="true"></canvas>
+  <div class="t t1" data-a="-1" data-b=".045"><h1>Follow the red container</h1><div class="po"><p>From the yard to the ship. We move freight by road, sea and air, and you talk to the same person all the way.</p><p class="gu"><a class="g" href="#izracun">Price a shipment</a><a class="g s" href="#sledi">Track a shipment</a></p></div></div>
+  <div class="t t2" id="t-st" data-a=".262" data-b=".385"><h2 class="skrito">Our services</h2><ul class="trak">
+    <li><h3>Road freight</h3><p>A full truck or a single pallet. We drive across Europe every working day.</p></li>
+    <li><h3>Sea freight</h3><p>Containers from Koper and Trieste to every continent. We book the space on the ship.</p></li>
+    <li><h3>Air freight</h3><p>For freight that has to be there the day after tomorrow. We collect it the same day.</p></li>
+    <li><h3>Customs</h3><p>The paperwork is ready before the truck leaves, so it doesn’t wait at the border.</p></li></ul></div>
+  <div class="t kor l pr" data-a=".466" data-b=".502"><h2>Collected at the time you choose</h2><p>The driver calls you thirty minutes ahead.</p></div>
+  <div class="t kor d" data-a=".517" data-b=".55"><h2>See where your freight is</h2><p>The position updates every ten minutes. No login needed.</p></div>
+  <div class="t kor l" data-a=".565" data-b=".602"><h2>We tell you about delays first</h2><p>With a new arrival time and a reason, not an excuse.</p></div>
+  <div class="t mor" data-a=".77" data-b=".85"><h2>Now it has nine days</h2><ul><li><b>Insured</b>for the full value of the goods</li><li><b>Sealed</b>from your yard to the recipient</li><li><b>Monitored</b>temperature and shocks all the way</li></ul></div>
+  <div class="t zr" data-a=".93" data-b="2"><h2>When it’s urgent, we go higher</h2><p>Air freight reaches anywhere in Europe the next day.</p></div>
+  <nav class="post" aria-label="Stops along the way"><button type="button" data-p="0">Yard</button><button type="button" data-p=".27">Truck</button><button type="button" data-p=".485">Road</button><button type="button" data-p=".7">Port</button><button type="button" data-p=".8">Sea</button><button type="button" data-p=".965">Air</button></nav>
+</div></section>
+<span id="storitve" class="sidro"></span>
+
+<section class="sle" id="sledi"><div class="sl-g"><h2>Where is my freight?</h2><form novalidate><label for="st">Shipment number</label><div><input id="st" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PRM 482 116" aria-describedby="st-n"><button class="g">Track</button></div><p id="st-n" role="alert"></p></form><p class="prim">Try: <button type="button">PRM 482 116</button><button type="button">PRM 730 205</button><button type="button">PRM 915 048</button></p></div><div class="sl-r" aria-live="polite"></div></section>
+
+<section class="izr" id="izracun"><h2>What does shipping cost?</h2><form class="iz-v" novalidate>
+  <div class="kra"><label>From<select name="od"></select></label><button type="button" class="men" aria-label="Swap direction"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg></button><label>To<select name="do"></select></label></div>
+  <div class="pal"><div class="pa-n"><label for="pl">Pallets</label><output for="pl"></output></div><svg class="prik" viewBox="0 0 1360 300" role="img" aria-label="Trailer load"></svg><input type="range" id="pl" min="1" max="33" value="12"><p class="op">Click the trailer or drag the slider. Up to 700 kg per pallet.</p></div>
+  <fieldset class="dod"><legend>Extras</legend><label><input type="checkbox" name="hl"><span>Refrigerated</span></label><label><input type="checkbox" name="dv"><span>Tail lift</span></label><label><input type="checkbox" name="za"><span>Insurance</span></label></fieldset></form>
+  <fieldset class="nac"><legend class="skrito">Mode of transport</legend></fieldset><div class="iz-d"><p class="op">Rough price excluding VAT. We confirm the final price within an hour.</p><button type="button" class="g" id="naprej">Send enquiry</button></div></section>
+
+<section class="skl" id="skladisce"><img src="../../../demo/premik/slike/skladisce-1920.webp" srcset="../../../demo/premik/slike/skladisce-1000.webp 1000w,../../../demo/premik/slike/skladisce-1920.webp 1920w,../../../demo/premik/slike/skladisce-2880.webp 2880w" sizes="100vw" alt="High-bay warehouse with a yellow forklift" width="2880" height="1620" loading="lazy"><div class="sk-b"><h2>It can wait here, too</h2><p>We have 18,000 pallet spaces in Koper and Ljubljana. You only pay for the days your goods are actually with us.</p></div></section>
+
+<section class="pov" id="povprasevanje"><div><h2>Tell us what we’re moving</h2><p class="uv">The person who will run your shipment replies. Within an hour during working hours.</p><dl class="nar"></dl></div>
+  <form novalidate><label>Name and company<input name="ime" autocomplete="name" required></label><div class="dva"><label>Email<input name="mail" type="email" inputmode="email" autocomplete="email" required></label><label>Collection date<input name="dan" type="date" required></label></div><label>What’s in the shipment?<textarea name="opis" rows="3" placeholder="For example furniture in boxes, 4 tonnes"></textarea></label><p class="nap" role="alert"></p><button class="g">Send enquiry</button><p class="op">Demo: your details stay in your browser.</p></form><div class="ok" tabindex="-1" hidden></div></section>
+</main>
+<footer class="no"><p>The company, prices and shipments are made up. Studio Vzletio built this site to show what a freight company’s website can do.</p><a class="g s" href="../../#kontakt">I want a site like this</a><p class="vel" aria-hidden="true">Premik</p></footer>
+<script src="premik.js?v=87285193" type="module"></script>
+</body></html>

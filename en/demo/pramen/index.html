@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-barva="cesnja">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><script src="../../../assets/js/jezik.js?v=52960a0f"></script>
+<title>Pramen | The hair salon where you try the colour first</title>
+<meta name="description" content="Try a new colour on your own photo, plan a visit with a known price and book your stylist. Demo project.">
+<meta name="theme-color" content="#E9B4B9">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Pramen | The hair salon where you try the colour first"><meta property="og:description" content="Try a new colour on your own photo, plan a visit with a known price and book your stylist. Demo project."><meta property="og:image" content="../../assets/og/pramen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23E9B4B9'/><path d='M9 5c0 9 12 9 12 22M14 5c0 8 9 9 9 17M9 14c1 5 6 6 6 13' fill='none' stroke='%238E1128' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="preload" as="image" href="../../../demo/pramen/slike/hm-cesnja.webp" media="(max-width:760px),(max-aspect-ratio:1/1)"><link rel="preload" as="image" imagesrcset="../../../demo/pramen/slike/h-cesnja-1600.webp 1600w, ../../../demo/pramen/slike/h-cesnja-2560.webp 2560w, ../../../demo/pramen/slike/h-cesnja-3840.webp 3840w" imagesizes="max(100vw,178vh)" media="(min-width:761px) and (min-aspect-ratio:1001/1000)">
+<link rel="stylesheet" href="../../../demo/osnova.css?v=a934960a">
+<link rel="stylesheet" href="../../../demo/pramen/pramen.css?v=e1bf7bb0">
+<script>if(self!==top)document.documentElement.classList.add('v-okvirju')</script>
+</head>
+<body>
+<a class="vz-demo" href="../../#projekti"><b>Demo project</b><span>Back to Vzletio</span></a>
+<header class="gl"><a class="zn" href="#vrh">Pramen</a><nav aria-label="Main menu"><a href="#preizkus">Try a colour</a><a href="#obisk">Prices</a><a href="#ekipa">Team</a><a href="#nega">Care</a><a href="#bon">Gift voucher</a><a class="mo" href="#termin">Book now</a></nav></header>
+<main>
+
+<section class="hero" id="vrh">
+  <div class="sl"><picture data-b="cesnja" class="je"><source media="(max-width:760px),(max-aspect-ratio:1/1)" srcset="../../../demo/pramen/slike/hm-cesnja.webp"><img srcset="../../../demo/pramen/slike/h-cesnja-1600.webp 1600w, ../../../demo/pramen/slike/h-cesnja-2560.webp 2560w, ../../../demo/pramen/slike/h-cesnja-3840.webp 3840w" sizes="max(100vw,178vh)" src="../../../demo/pramen/slike/h-cesnja-2560.webp" alt="Portrait with long cherry-red hair" width="3840" height="2160" fetchpriority="high"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="ht"><h1><span>A new colour,</span> <span>before you</span> <span>sit down.</span></h1><p>Pick a strand. It recolours the hair in the picture and the whole page.</p></div>
+  <div class="hk"><div class="karta" role="radiogroup" aria-label="Hair colour"></div><div class="hi"><p class="ime" aria-live="polite"></p><div class="gu"><a class="g" href="#termin" data-storitev="barva">Book this colour</a><a class="g2" href="#preizkus">Try it on your photo</a></div></div></div>
+  <button type="button" class="pavza" hidden>Pause motion</button>
+</section>
+
+<section class="pz w" id="preizkus">
+  <div class="pz-o"><img class="pz-p" src="../../../demo/pramen/slike/jaz-predogled.webp" alt="" width="1040" height="1300" loading="lazy"><canvas width="1200" height="1500" role="img" aria-label="Hair colour preview"></canvas><p class="pz-n" role="status" hidden></p><button type="button" class="drzi">Hold for before</button></div>
+  <div class="pz-b">
+    <h2>How would it suit you?</h2>
+    <p>Upload your photo. The page finds the hair by itself and recolours it, leaving your face and the background alone.</p>
+    <div class="karta mala" role="radiogroup" aria-label="Colour on the photo"></div>
+    <label class="dr"><span>Colour strength <output>85 %</output></span><input type="range" min="20" max="100" value="85" id="moc"></label>
+    <div class="gu"><label class="g">Upload a photo<input type="file" accept="image/*" class="skrito" id="slika"></label><label class="g2 samotel">Take a photo<input type="file" accept="image/*" capture="user" class="skrito" id="kamera"></label><button type="button" class="g2" id="shrani">Save picture</button></div>
+    <p class="op">The photo stays on your device and is never sent anywhere. Hair detection takes a few seconds to load the first time (about 15 MB). The preview is approximate, and we settle the final shade in the salon.</p>
+  </div>
+</section>
+
+<section class="ob" id="obisk"><div class="w ob-g">
+  <div class="ob-l"><canvas aria-hidden="true"></canvas><p>Comb them.</p></div>
+  <div class="ob-d">
+    <h2>Plan your visit. You know the price up front.</h2>
+    <div class="zav" role="group" aria-label="Who for"><button type="button" data-k="z" aria-pressed="true">Women</button><button type="button" data-k="m" aria-pressed="false">Men</button><button type="button" data-k="o" aria-pressed="false">Kids</button></div>
+    <label class="dr" id="dolz-o"><span>Your hair length <output></output></span><input type="range" min="8" max="70" value="46" id="dolz"></label>
+    <ul class="st"></ul>
+    <div class="vs"><p><b id="vsota">€0</b><span id="cas"></span></p><a class="g" href="#termin">Choose a time</a></div>
+  </div>
+</div></section>
+
+<section class="ek w" id="ekipa">
+  <h2>Three chairs, three people. Each does what they do best.</h2>
+  <div class="ek-g"></div>
+</section>
+
+<section class="pp" aria-labelledby="pp-n"><div class="w pp-g">
+  <div class="pp-t"><h2 id="pp-n">Four hours on a Saturday.</h2><p>The old highlights were three different colours and the ends were dry. We cut three centimetres, evened out the roots and painted a balayage from chocolate to honey.</p><p class="pp-c">Balayage for medium-length hair and a cut: <b>€163</b></p><button type="button" class="g" id="pp-daj">Add to my visit</button></div>
+  <div class="pp-s" style="--p:52%"><img src="../../../demo/pramen/slike/po-1000.webp" srcset="../../../demo/pramen/slike/po-1000.webp 1000w, ../../../demo/pramen/slike/po-2000.webp 2000w" sizes="(max-width:900px) 100vw, 60vw" alt="After the visit: shiny waves fading naturally to honey ends" width="3312" height="2480" loading="lazy"><img class="a" src="../../../demo/pramen/slike/prej-1000.webp" srcset="../../../demo/pramen/slike/prej-1000.webp 1000w, ../../../demo/pramen/slike/prej-2000.webp 2000w" sizes="(max-width:900px) 100vw, 60vw" alt="Before the visit: dry hair with uneven old highlights" width="3312" height="2480" loading="lazy"><i aria-hidden="true"></i><span class="l">Before</span><span class="d">After</span><input type="range" min="0" max="100" value="52" step=".5" aria-label="Move the line between before and after"></div>
+</div></section>
+
+<section class="gv" id="glave"><div class="w gv-g"><h2>Point to it</h2><p>Pick a hairstyle you like. We attach the picture to your booking.</p><div class="gv-p"><button type="button" aria-label="Previous hairstyles">‹</button><button type="button" aria-label="Next hairstyles">›</button></div></div><div class="trak" tabindex="0" role="group" aria-label="Hairstyles"></div></section>
+
+<section class="te" id="termin"><div class="w">
+  <h2>Book your visit</h2>
+  <div class="te-p" id="te-p">
+    <div class="te-1"><h3>Your visit</h3><ul class="te-s"></ul><p class="te-v"></p><a href="#obisk" class="po">Change services</a><h3 id="kdo-n">With whom</h3><div class="kdo" role="group" aria-labelledby="kdo-n"></div></div>
+    <div class="te-2"><h3 id="dan-n">Day</h3><div class="dnevi" role="group" aria-labelledby="dan-n"></div><h3 id="ura-n">Time</h3><div class="ure" role="group" aria-labelledby="ura-n"></div>
+      <form novalidate><div class="po2"><label>Full name<input name="ime" autocomplete="name" required></label><label>Phone<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label></div><label>Message to your stylist<textarea name="spor" rows="2" placeholder="For example: sensitive scalp"></textarea></label><label class="kl"><input type="checkbox" name="opom" checked><span>Text me a reminder the day before</span></label><p class="nap" role="alert"></p><button class="g" type="submit">Confirm booking</button><p class="op">Demo: your details stay in your browser and the salon doesn’t exist.</p></form></div>
+  </div>
+  <div class="te-k" id="te-k" hidden tabindex="-1"></div>
+</div></section>
+
+<section class="ne" id="nega">
+  <div class="ne-s"><img src="../../../demo/pramen/slike/izdelki-1920.webp" srcset="../../../demo/pramen/slike/izdelki-1000.webp 1000w, ../../../demo/pramen/slike/izdelki-1920.webp 1920w, ../../../demo/pramen/slike/izdelki-2880.webp 2880w" sizes="(max-width:900px) 100vw, 62vw" alt="Shampoo, mask, oil and brush" width="2880" height="1620" loading="lazy"></div>
+  <div class="ne-b"><h2>What does your hair need at home?</h2><div class="kviz"></div><div class="kos"><h3>Set aside for you</h3><ul></ul><p class="kos-v"></p><button type="button" class="g" id="odlozi">Set aside at the salon</button><p class="op" role="status" id="kos-s"></p></div></div>
+</section>
+
+<section class="bo w" id="bon">
+  <div class="bo-o"><div class="bon"><svg viewBox="0 0 640 400" preserveAspectRatio="none" aria-hidden="true"></svg><b>Pramen</b><span class="bz"></span><p><span class="bi"></span><span class="bs"></span></p></div></div>
+  <div class="bo-b"><h2>Give someone a good hair day</h2><fieldset class="zn-z"><legend>Amount</legend></fieldset><div class="po2"><label>Who for<input id="b-ime" maxlength="24" placeholder="Name"></label><label>Short message<input id="b-spor" maxlength="60" placeholder="Happy birthday!"></label></div><button type="button" class="g" id="b-pre">Download voucher</button><p class="op">The voucher downloads as a picture. It can’t be redeemed in the demo.</p></div>
+</section>
+
+<section class="kj" id="kje"><img src="../../../demo/pramen/slike/salon-1920.webp" srcset="../../../demo/pramen/slike/salon-1000.webp 1000w, ../../../demo/pramen/slike/salon-1920.webp 1920w, ../../../demo/pramen/slike/salon-2880.webp 2880w" sizes="100vw" alt="Salon interior with three chairs and round mirrors" width="2880" height="1620" loading="lazy">
+  <div class="kj-b"><h2 id="stanje"></h2><table><tbody></tbody></table><p>Trg pod lipo 4, a made-up town. Step-free entrance, and you can leave your bike by the window.</p></div></section>
+</main>
+<footer class="no"><p class="zn">Pramen</p><p>The salon, people and prices are made up. Studio Vzletio built this site to show what a hair salon’s website can do.</p><a class="g3" href="../../#kontakt">I want a site like this</a></footer>
+
+<div class="dno"><a class="g" href="#termin">Book now</a><button type="button" class="g2 vp">Ask</button></div>
+<button type="button" class="vp vpr" aria-expanded="false" aria-controls="klepet">Ask</button>
+<div class="klepet" id="klepet" role="dialog" aria-label="Chat with the salon" hidden><header><b>Ask Pramen</b><button type="button" class="x" aria-label="Close">×</button></header><div class="kp" aria-live="polite"></div><div class="kh"></div><form><input aria-label="Your question" placeholder="Type a question" autocomplete="off" enterkeyhint="send"><button class="g">Send</button></form><p class="op">Demo: the replies are prepared in advance.</p></div>
+<dialog class="po-d" aria-labelledby="po-n"><button type="button" class="x" aria-label="Close">×</button><img alt="" width="1760" height="2352"><div><h2 id="po-n"></h2><p></p><button type="button" class="g">I want one</button></div></dialog>
+<script src="pramen.js?v=b0129afd" defer></script>
+</body>
+</html>
