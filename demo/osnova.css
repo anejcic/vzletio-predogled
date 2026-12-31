@@ -74,3 +74,6 @@ select.vz-jezik{position:absolute;width:auto;min-height:0;margin:0;z-index:10;to
 @media print{.vz-jezik{display:none}}
 /* dolge nemške besede na telefonu */
 @media(max-width:560px){html:lang(de) body{hyphens:auto;overflow-wrap:break-word}html:lang(de) .brit{grid-template-columns:minmax(0,1fr)}}
+/* Pisava strani Smaragd */
+@font-face{font-family:"Instrument Serif";src:url(pisave/instrserif-ext.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+100-24F,U+1E00-1EFF}
+@font-face{font-family:"Instrument Serif";src:url(pisave/instrserif.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2212}
